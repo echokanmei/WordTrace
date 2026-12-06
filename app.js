@@ -206,8 +206,136 @@ class WordTraceApp {
     document.getElementById('reading-actions').classList.remove('hidden');
 
     await this.renderArticleWithHighlights();
+    await this.updateUnitPickerControls();
     await this.loadArticles();
     if (window.lucide) window.lucide.createIcons();
+  }
+
+  async updateUnitPickerControls() {
+    const topBtn = document.getElementById('btn-unit-word-picker');
+    const topLabel = document.getElementById('btn-unit-word-picker-label');
+    const footer = document.getElementById('unit-picker-footer');
+    const footerDesc = document.getElementById('unit-picker-footer-desc');
+    if (!topBtn || !footer) return;
+
+    const pool = this.currentArticle && Array.isArray(this.currentArticle.textbookWords)
+      ? this.currentArticle.textbookWords
+      : [];
+
+    if (!this.currentArticle || pool.length === 0) {
+      topBtn.classList.add('hidden');
+      footer.classList.add('hidden');
+      return;
+    }
+
+    const existing = await window.wordTraceDB.getWordsByArticle(this.currentArticle.id);
+    const existingSet = new Set(existing.map(w => w.word.toLowerCase().trim()));
+    const addedCount = pool.filter(w => existingSet.has(w.word.toLowerCase().trim())).length;
+
+    topBtn.classList.remove('hidden');
+    topLabel.textContent = `选词背诵 (${addedCount}/${pool.length})`;
+    footer.classList.remove('hidden');
+    footerDesc.textContent = addedCount === pool.length
+      ? `本单元全部 ${pool.length} 个课本生词均已加入单词本，可前往「复习」刷闪卡。`
+      : `本单元共有 ${pool.length} 个课本生词（已加入 ${addedCount} 个），读完或跳过阅读均可勾选不认识的词加入复习。`;
+  }
+
+  async openUnitWordPicker() {
+    if (!this.currentArticle || !Array.isArray(this.currentArticle.textbookWords) || this.currentArticle.textbookWords.length === 0) {
+      alert('当前文章没有预置课本生词。');
+      return;
+    }
+
+    const pool = this.currentArticle.textbookWords;
+    const existing = await window.wordTraceDB.getWordsByArticle(this.currentArticle.id);
+    const existingSet = new Set(existing.map(w => w.word.toLowerCase().trim()));
+
+    document.getElementById('unit-picker-title').textContent = `勾选课本生词 · ${this.currentArticle.title}`;
+    const listEl = document.getElementById('unit-picker-list');
+    listEl.innerHTML = '';
+
+    pool.forEach((w, idx) => {
+      const isAdded = existingSet.has(w.word.toLowerCase().trim());
+      const row = document.createElement('label');
+      row.className = `flex items-start gap-2.5 p-2.5 rounded-xl border text-xs transition-colors ${
+        isAdded
+          ? 'border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/40 dark:bg-emerald-950/20 opacity-80 cursor-default'
+          : 'border-[var(--border-color)] hover:bg-[var(--bg-muted)]/60 cursor-pointer'
+      }`;
+      row.innerHTML = `
+        <input type="checkbox" class="unit-word-checkbox mt-0.5 rounded" data-index="${idx}" ${isAdded ? 'checked disabled' : 'checked'} onchange="app.updateUnitPickerStats()">
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="font-bold text-sm text-blue-600 dark:text-blue-400">${this.escapeHTML(w.word)}</span>
+            ${w.phonetic ? `<span class="font-mono text-[11px] text-[var(--text-muted)]">${this.escapeHTML(w.phonetic)}</span>` : ''}
+            ${isAdded ? `<span class="text-[10px] px-1.5 py-0.2 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 font-semibold">已在词本</span>` : ''}
+          </div>
+          <div class="text-[11px] text-[var(--text-main)] mt-0.5 leading-snug">${this.escapeHTML(w.definition)}</div>
+        </div>
+      `;
+      listEl.appendChild(row);
+    });
+
+    this.updateUnitPickerStats();
+    document.getElementById('modal-unit-words').classList.add('open');
+    if (window.lucide) window.lucide.createIcons();
+  }
+
+  closeUnitWordPicker() {
+    document.getElementById('modal-unit-words').classList.remove('open');
+  }
+
+  toggleAllUnitWords(checked) {
+    document.querySelectorAll('.unit-word-checkbox:not(:disabled)').forEach(cb => {
+      cb.checked = checked;
+    });
+    this.updateUnitPickerStats();
+  }
+
+  updateUnitPickerStats() {
+    const checkboxes = Array.from(document.querySelectorAll('.unit-word-checkbox'));
+    const newChecked = checkboxes.filter(cb => !cb.disabled && cb.checked).length;
+    const alreadyAdded = checkboxes.filter(cb => cb.disabled).length;
+    const statsEl = document.getElementById('unit-picker-stats');
+    const confirmBtn = document.getElementById('unit-picker-confirm-btn');
+    if (statsEl) {
+      statsEl.textContent = `本次新增 ${newChecked} 词（已加入 ${alreadyAdded} / ${checkboxes.length}）`;
+    }
+    if (confirmBtn) {
+      confirmBtn.disabled = newChecked === 0;
+      confirmBtn.classList.toggle('opacity-50', newChecked === 0);
+      confirmBtn.innerHTML = newChecked > 0
+        ? `<i data-lucide="check" class="w-3.5 h-3.5"></i> 将选中的 ${newChecked} 个词加入复习`
+        : '本单元无可新增词';
+      if (window.lucide) window.lucide.createIcons();
+    }
+  }
+
+  async confirmUnitWordsToVocab() {
+    if (!this.currentArticle) return;
+    const pool = this.currentArticle.textbookWords || [];
+    const selected = [];
+    document.querySelectorAll('.unit-word-checkbox:not(:disabled):checked').forEach(cb => {
+      const idx = Number(cb.getAttribute('data-index'));
+      if (pool[idx]) selected.push(pool[idx]);
+    });
+
+    if (selected.length === 0) return;
+
+    const { addedCount } = await window.wordTraceDB.addUnitTextbookWords(this.currentArticle, selected);
+    this.allVocabCache = [];
+    this.closeUnitWordPicker();
+    await this.renderArticleWithHighlights();
+    await this.updateUnitPickerControls();
+    await this.updateReviewBadge();
+
+    if (confirm(`✅ 已将 ${addedCount} 个本单元课本生词加入单词本与复习计划！\n\n是否现在就去复习本单元单词？`)) {
+      this.switchTab('review');
+      await this.populateReviewScopeFilter();
+      const select = document.getElementById('review-scope-filter');
+      if (select) select.value = `article:${this.currentArticle.id}`;
+      await this.initReviewSession();
+    }
   }
 
   escapeHTML(str) {
@@ -916,6 +1044,7 @@ class WordTraceApp {
         }
 
         if (installed) {
+          const isLegacyInstall = installed.poolWordCount === 0;
           return `
             <div class="bg-[var(--bg-surface)] p-5 rounded-2xl border-2 border-emerald-500/40 shadow-sm flex flex-col justify-between gap-4">
               <div class="space-y-2">
@@ -929,12 +1058,20 @@ class WordTraceApp {
                 <p class="text-xs text-[var(--text-main)] leading-relaxed">${book.description}</p>
                 <div class="flex items-center gap-3 text-[11px] text-[var(--text-muted)] pt-1">
                   <span>📖 ${installed.articleCount} 篇单元课文</span>
-                  <span>🔖 ${installed.wordCount} 词${installed.customWordCount > 0 ? `（含自收 ${installed.customWordCount}）` : ''}</span>
+                  <span>🔖 已选背 ${installed.wordCount} / ${installed.poolWordCount || book.wordCount} 词${installed.customWordCount > 0 ? `（含自收 ${installed.customWordCount}）` : ''}</span>
                 </div>
+                ${isLegacyInstall ? `
+                  <div class="mt-2 p-2.5 rounded-lg bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-[11px] text-amber-800 dark:text-amber-300 space-y-1.5">
+                    <div>发现新版教材包：支持「按单元勾选生词再加入复习」，且补全了全部 288 条课本原句。</div>
+                    <button onclick="app.upgradeTextbookPack('${book.packId}', '${book.file}', '${book.name}')" class="btn bg-amber-500 hover:bg-amber-600 text-white text-[11px] py-1 px-2.5">
+                      一键升级为按单元选词版
+                    </button>
+                  </div>
+                ` : ''}
               </div>
               <div class="flex items-center gap-2">
                 <button onclick="app.openPackInReader('${book.packId}')" class="btn btn-primary flex-1 text-xs py-2">
-                  <i data-lucide="book-open" class="w-3.5 h-3.5"></i> 读课文
+                  <i data-lucide="book-open" class="w-3.5 h-3.5"></i> 读课文 / 选词
                 </button>
                 <button onclick="app.openPackInReview('${book.packId}')" class="btn btn-outline flex-1 text-xs py-2 border-blue-500 text-blue-600 hover:bg-blue-50">
                   <i data-lucide="brain" class="w-3.5 h-3.5"></i> 背单词
@@ -992,12 +1129,22 @@ class WordTraceApp {
       await this.loadTextbookPacks();
 
       if (!result.alreadyInstalled) {
-        alert(`✅ 下载成功！已离线存入本机：\n• ${result.importedUnits} 篇单元课文\n• ${result.importedWords} 个课本生词（已带「课本」标识）\n\n现在可以点击「读课文」或「背单词」开始学习！`);
+        alert(`✅ 下载成功！已离线存入本机：\n• ${result.importedUnits} 篇单元课文\n• ${result.poolWords} 个课本待选生词（不会一次性塞满复习红点）\n\n点击「读课文 / 选词」，进入任意单元即可阅读课文或直接勾选本单元生词加入复习！`);
       }
     } catch (err) {
       alert('下载教材失败：' + err.message);
       await this.loadTextbookPacks();
     }
+  }
+
+  async upgradeTextbookPack(packId, filePath, name) {
+    if (!confirm(`将把《${name}》升级为新版（移除旧版自动塞入的 288 词，改为按单元勾选加入复习，并补全全部 288 条课本原句）。确定继续吗？`)) return;
+    await window.wordTraceDB.removeTextbookPack(packId);
+    if (this.currentArticle && this.currentArticle.packId === packId) {
+      this.currentArticle = null;
+    }
+    this.allVocabCache = [];
+    await this.downloadTextbookPack(packId, filePath);
   }
 
   async removeTextbookPack(packId, name) {

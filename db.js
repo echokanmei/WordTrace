@@ -65,6 +65,7 @@ class WordTraceDB {
         packShortName: meta.packShortName || '',
         unitKey: meta.unitKey || '',
         unitOrder: typeof meta.unitOrder === 'number' ? meta.unitOrder : null,
+        textbookWords: Array.isArray(meta.textbookWords) ? meta.textbookWords : [],
         createdAt: meta.createdAt || new Date().toISOString()
       };
       const req = store.add(article);
@@ -239,11 +240,13 @@ class WordTraceDB {
           packName: a.packName || a.packId,
           packShortName: a.packShortName || '',
           articleCount: 0,
+          poolWordCount: 0,
           wordCount: 0,
           customWordCount: 0
         };
       }
       info[a.packId].articleCount += 1;
+      info[a.packId].poolWordCount += (a.textbookWords || []).length;
     });
     words.forEach(w => {
       if (!w.packId || !info[w.packId]) return;
@@ -265,39 +268,59 @@ class WordTraceDB {
     }
 
     let importedUnits = 0;
-    let importedWords = 0;
+    let poolWords = 0;
 
+    // 仅导入课文与各单元“课本待选词池”，不一次性塞进复习队列，由用户按单元勾选确认后再加入复习
     for (let i = 0; i < packData.units.length; i++) {
       const unit = packData.units[i];
-      const articleId = await this.saveArticle(unit.title, unit.content, {
+      const unitWords = unit.words || [];
+      await this.saveArticle(unit.title, unit.content, {
         packId: packData.packId,
         packName: packData.name,
         packShortName: packData.shortName || '',
         unitKey: unit.unitKey || '',
-        unitOrder: i
+        unitOrder: i,
+        textbookWords: unitWords
       });
       importedUnits += 1;
-
-      for (const w of (unit.words || [])) {
-        await this.addWord({
-          word: w.word,
-          phonetic: w.phonetic || '',
-          definition: w.definition || '',
-          enDef: w.enDef || '',
-          collocations: w.collocations || [],
-          relationTag: w.relationTag || '',
-          contextSentence: w.contextSentence || '',
-          articleId: articleId,
-          articleTitle: unit.title,
-          packId: packData.packId,
-          packShortName: packData.shortName || '',
-          isTextbook: true
-        });
-        importedWords += 1;
-      }
+      poolWords += unitWords.length;
     }
 
-    return { alreadyInstalled: false, packId: packData.packId, importedUnits, importedWords };
+    return { alreadyInstalled: false, packId: packData.packId, importedUnits, poolWords };
+  }
+
+  async addUnitTextbookWords(article, selectedWords) {
+    await this.init();
+    const existing = await this.getWordsByArticle(article.id);
+    const existingSet = new Set(existing.map(w => w.word.toLowerCase().trim()));
+
+    let addedCount = 0;
+    let skippedCount = 0;
+
+    for (const w of selectedWords) {
+      const key = (w.word || '').toLowerCase().trim();
+      if (!key || existingSet.has(key)) {
+        skippedCount += 1;
+        continue;
+      }
+      await this.addWord({
+        word: w.word,
+        phonetic: w.phonetic || '',
+        definition: w.definition || '',
+        enDef: w.enDef || '',
+        collocations: w.collocations || [],
+        relationTag: w.relationTag || '',
+        contextSentence: w.contextSentence || '',
+        articleId: article.id,
+        articleTitle: article.title,
+        packId: article.packId || null,
+        packShortName: article.packShortName || '',
+        isTextbook: true
+      });
+      existingSet.add(key);
+      addedCount += 1;
+    }
+    return { addedCount, skippedCount };
   }
 
   async removeTextbookPack(packId) {

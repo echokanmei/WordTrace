@@ -136,7 +136,10 @@
                     </span>
                   </div>
                 </div>
-                <div id="reading-actions" class="hidden flex items-center gap-2">
+                <div id="reading-actions" class="hidden flex flex-wrap items-center gap-2">
+                  <button id="btn-unit-word-picker" onclick="app.openUnitWordPicker()" class="hidden btn btn-primary text-xs py-1 px-2.5">
+                    <i data-lucide="list-checks" class="w-3.5 h-3.5"></i> <span id="btn-unit-word-picker-label">本单元课本词</span>
+                  </button>
                   <button onclick="app.exportCurrentBook()" title="微信分享此书词单" class="btn btn-outline text-xs py-1 px-2.5">
                     <i data-lucide="share-2" class="w-3.5 h-3.5 text-blue-500"></i> 分享本书词单
                   </button>
@@ -154,6 +157,22 @@
                   <p class="text-xs mt-1">点击左侧「新增」粘贴一段英文，或导入本地文章，开始在真实语境中相遇生词。</p>
                 </div>
               </article>
+
+              <!-- 教材单元底部引导：勾选本单元课本生词加入复习 -->
+              <div id="unit-picker-footer" class="hidden mt-8 pt-5 border-t border-[var(--border-color)] flex flex-wrap items-center justify-between gap-3 bg-blue-50/60 dark:bg-blue-950/30 p-4 rounded-xl border border-blue-100 dark:border-blue-900/50">
+                <div class="space-y-0.5">
+                  <div class="text-xs font-bold text-blue-800 dark:text-blue-300 flex items-center gap-1.5">
+                    <i data-lucide="list-checks" class="w-4 h-4"></i>
+                    <span>本单元课本生词待选</span>
+                  </div>
+                  <p id="unit-picker-footer-desc" class="text-[11px] text-blue-700/80 dark:text-blue-300/80">
+                    读完本单元（或直接跳过阅读）后，勾选不认识的词加入艾宾浩斯复习计划。
+                  </p>
+                </div>
+                <button onclick="app.openUnitWordPicker()" class="btn btn-primary text-xs py-2 px-4 shrink-0">
+                  <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> 勾选本单元生词
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -323,7 +342,7 @@
             <span>初中教材前置词书 · 按需下载到手机</span>
           </div>
           <p class="text-xs text-blue-700 dark:text-blue-400 mt-1.5 leading-relaxed">
-            选择需要的教材一键下载到本机浏览器离线保存。每单元拆分为独立课文，自带课本核心生词（带「课本」标识）并匹配课文原句；阅读时你也可以继续划词补充，新词会自动归入对应单元的单词本。
+            选择需要的教材一键下载到本机浏览器离线保存。每单元拆分为独立课文，自带课本生词待选池（不会一下子塞满复习红点）；你可以读完课文（或直接打开单元）后勾选不认识的课本词加入复习，阅读时划词收集的新词也会归入同一单元。
           </p>
         </div>
 
@@ -467,6 +486,40 @@
       <div class="flex items-center justify-end gap-2 pt-2 border-t border-[var(--border-color)]">
         <button onclick="app.closeNewArticleModal()" class="btn btn-outline text-xs">取消</button>
         <button onclick="app.saveNewArticle()" class="btn btn-primary text-xs">保存并开始阅读</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 模态框：勾选本单元课本生词加入复习 ==================== -->
+  <div id="modal-unit-words" class="modal-backdrop">
+    <div class="modal-content space-y-4" style="max-width: 620px;">
+      <div class="flex items-center justify-between border-b border-[var(--border-color)] pb-3">
+        <div>
+          <h3 id="unit-picker-title" class="font-bold text-base">勾选本单元课本生词</h3>
+          <p id="unit-picker-subtitle" class="text-xs text-[var(--text-muted)] mt-0.5">取消勾选已认识的词，只把需要背的词加入艾宾浩斯复习</p>
+        </div>
+        <button onclick="app.closeUnitWordPicker()" class="text-[var(--text-muted)] hover:text-red-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex items-center gap-2">
+          <button onclick="app.toggleAllUnitWords(true)" class="btn btn-outline text-[11px] py-1 px-2.5">全选未加入</button>
+          <button onclick="app.toggleAllUnitWords(false)" class="btn btn-outline text-[11px] py-1 px-2.5">清空勾选</button>
+        </div>
+        <span id="unit-picker-stats" class="text-[var(--text-muted)] font-mono">已选 0 词</span>
+      </div>
+
+      <div id="unit-picker-list" class="space-y-1.5 max-h-[50vh] overflow-y-auto pr-1">
+        <!-- 动态填充 -->
+      </div>
+
+      <div class="flex items-center justify-end gap-2 pt-2 border-t border-[var(--border-color)]">
+        <button onclick="app.closeUnitWordPicker()" class="btn btn-outline text-xs">稍后再选</button>
+        <button id="unit-picker-confirm-btn" onclick="app.confirmUnitWordsToVocab()" class="btn btn-primary text-xs">
+          <i data-lucide="check" class="w-3.5 h-3.5"></i> 加入单词本并开始复习
+        </button>
       </div>
     </div>
   </div>
