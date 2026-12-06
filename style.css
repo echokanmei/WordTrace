@@ -86,6 +86,60 @@ body {
   transform: translateY(-1px);
 }
 
+/* 课本预置生词高亮（柔和天蓝色，与自己划词的黄色区分） */
+.word-highlight-textbook {
+  background-color: rgba(59, 130, 246, 0.13);
+  border-bottom: 2px dotted rgba(59, 130, 246, 0.65);
+}
+body.theme-sepia .word-highlight-textbook {
+  background-color: rgba(139, 92, 246, 0.13);
+  border-bottom: 2px dotted rgba(139, 92, 246, 0.6);
+}
+body.theme-dark .word-highlight-textbook {
+  background-color: rgba(96, 165, 250, 0.22);
+  border-bottom: 2px dotted rgba(96, 165, 250, 0.75);
+}
+
+/* 课本词 / 自收词小标识徽章 */
+.badge-textbook {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 10px;
+  line-height: 1.2;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 9999px;
+  background-color: rgba(59, 130, 246, 0.12);
+  color: #2563eb;
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  white-space: nowrap;
+}
+body.theme-dark .badge-textbook {
+  background-color: rgba(59, 130, 246, 0.22);
+  color: #93c5fd;
+  border-color: rgba(96, 165, 250, 0.35);
+}
+.badge-custom {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 10px;
+  line-height: 1.2;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 9999px;
+  background-color: rgba(245, 158, 11, 0.14);
+  color: #b45309;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  white-space: nowrap;
+}
+body.theme-dark .badge-custom {
+  background-color: rgba(245, 158, 11, 0.22);
+  color: #fcd34d;
+  border-color: rgba(251, 191, 36, 0.35);
+}
+
 /* 划词查询气泡弹窗 */
 #lookup-bubble {
   position: absolute;

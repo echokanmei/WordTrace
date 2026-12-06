@@ -9,6 +9,9 @@ class WordTraceApp {
     this.currentReviewList = [];
     this.currentReviewIndex = 0;
     this.isCardFlipped = false;
+    this.readerBookFilter = 'all';
+    this.allVocabCache = [];
+    this.packsManifest = null;
   }
 
   async init() {
@@ -63,9 +66,11 @@ class WordTraceApp {
     if (activeTab) activeTab.classList.remove('hidden');
 
     if (tabName === 'review') {
-      this.initReviewSession();
+      this.populateReviewScopeFilter().then(() => this.initReviewSession());
     } else if (tabName === 'vocab') {
       this.loadVocabList();
+    } else if (tabName === 'packs') {
+      this.loadTextbookPacks();
     } else if (tabName === 'share') {
       this.populateShareOptions();
     }
@@ -79,15 +84,80 @@ class WordTraceApp {
   }
 
   // ==================== 1. 阅读器逻辑 ====================
-  async loadArticles() {
-    const articles = await window.wordTraceDB.getArticles();
+  async populateReaderBookFilter(articles) {
+    const select = document.getElementById('reader-book-filter');
+    if (!select) return;
+    const prevVal = this.readerBookFilter || select.value || 'all';
+
+    const packsMap = new Map();
+    let hasCustom = false;
+    articles.forEach(a => {
+      if (a.packId) {
+        if (!packsMap.has(a.packId)) {
+          packsMap.set(a.packId, a.packName || a.packId);
+        }
+      } else {
+        hasCustom = true;
+      }
+    });
+
+    select.innerHTML = '<option value="all">全部文章与课文</option>';
+    packsMap.forEach((name, packId) => {
+      const opt = document.createElement('option');
+      opt.value = `pack:${packId}`;
+      opt.textContent = `📚 ${name}`;
+      select.appendChild(opt);
+    });
+    if (hasCustom) {
+      const opt = document.createElement('option');
+      opt.value = 'custom';
+      opt.textContent = '✍️ 我的自建文章';
+      select.appendChild(opt);
+    }
+
+    const exists = Array.from(select.options).some(o => o.value === prevVal);
+    select.value = exists ? prevVal : 'all';
+    this.readerBookFilter = select.value;
+  }
+
+  async onReaderFilterChange() {
+    const select = document.getElementById('reader-book-filter');
+    this.readerBookFilter = select ? select.value : 'all';
+    await this.loadArticles(true);
+  }
+
+  async loadArticles(autoSelectFirst = false) {
+    const allArticles = await window.wordTraceDB.getArticles();
+    await this.populateReaderBookFilter(allArticles);
+
+    let articles = allArticles;
+    if (this.readerBookFilter.startsWith('pack:')) {
+      const pid = this.readerBookFilter.slice(5);
+      articles = allArticles
+        .filter(a => a.packId === pid)
+        .sort((a, b) => (a.unitOrder ?? 999) - (b.unitOrder ?? 999));
+    } else if (this.readerBookFilter === 'custom') {
+      articles = allArticles.filter(a => !a.packId);
+    } else {
+      // 全部视图：教材按单元正序，自建按时间倒序
+      const customArts = allArticles.filter(a => !a.packId);
+      const packArts = allArticles
+        .filter(a => a.packId)
+        .sort((a, b) => {
+          if (a.packId !== b.packId) return a.packId.localeCompare(b.packId);
+          return (a.unitOrder ?? 999) - (b.unitOrder ?? 999);
+        });
+      articles = [...customArts, ...packArts];
+    }
+
     const listEl = document.getElementById('article-list');
     listEl.innerHTML = '';
 
     if (articles.length === 0) {
       listEl.innerHTML = `
-        <div class="p-3 text-center text-xs text-[var(--text-muted)] border border-dashed border-[var(--border-color)] rounded-lg">
-          暂无文章，点击上方「新增」
+        <div class="p-3 text-center text-xs text-[var(--text-muted)] border border-dashed border-[var(--border-color)] rounded-lg space-y-1.5">
+          <div>暂无文章，可点击上方「新增」</div>
+          <div>或前往 <button onclick="app.switchTab('packs')" class="text-blue-500 underline font-medium">教材库</button> 下载课本课文</div>
         </div>`;
       return;
     }
@@ -101,18 +171,19 @@ class WordTraceApp {
       }`;
       item.onclick = () => this.selectArticle(art.id);
       item.innerHTML = `
-        <div class="flex items-center justify-between">
+        <div class="flex items-center justify-between gap-1.5">
           <span class="truncate font-medium">${art.title}</span>
-          <span class="text-[10px] text-[var(--text-muted)]">${art.wordCount || 0}词</span>
+          <span class="text-[10px] text-[var(--text-muted)] shrink-0">${art.wordCount || 0}词</span>
         </div>
-        <div class="text-[10px] text-[var(--text-muted)] mt-1">
-          ${new Date(art.createdAt).toLocaleDateString()}
+        <div class="flex items-center justify-between text-[10px] text-[var(--text-muted)] mt-1">
+          <span>${art.packShortName ? `<span class="badge-textbook">${art.packShortName}教材</span>` : new Date(art.createdAt).toLocaleDateString()}</span>
         </div>
       `;
       listEl.appendChild(item);
     });
 
-    if (!this.currentArticle && articles.length > 0) {
+    const currentInList = this.currentArticle && articles.some(a => a.id === this.currentArticle.id);
+    if ((!this.currentArticle || (autoSelectFirst && !currentInList)) && articles.length > 0) {
       this.selectArticle(articles[0].id);
     }
   }
@@ -123,8 +194,15 @@ class WordTraceApp {
     this.currentArticle = article;
 
     document.getElementById('reading-title').textContent = article.title;
-    document.getElementById('meta-date').textContent = '添加于: ' + new Date(article.createdAt).toLocaleDateString();
+    document.getElementById('meta-date').textContent = article.packName
+      ? `📚 ${article.packName}`
+      : '添加于: ' + new Date(article.createdAt).toLocaleDateString();
     document.getElementById('meta-words').textContent = `${article.wordCount || 0} 词`;
+    const legendEl = document.getElementById('meta-legend');
+    if (legendEl) {
+      if (article.packId) legendEl.classList.remove('hidden');
+      else legendEl.classList.add('hidden');
+    }
     document.getElementById('reading-actions').classList.remove('hidden');
 
     await this.renderArticleWithHighlights();
@@ -132,25 +210,47 @@ class WordTraceApp {
     if (window.lucide) window.lucide.createIcons();
   }
 
+  escapeHTML(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
   async renderArticleWithHighlights() {
     if (!this.currentArticle) return;
     const bodyEl = document.getElementById('reading-body');
     const words = await window.wordTraceDB.getWordsByArticle(this.currentArticle.id);
     
-    let content = this.currentArticle.content;
+    let html = this.escapeHTML(this.currentArticle.content);
 
-    // 按词长降序排列，优先精准匹配长词组（如 look forward to 优先于 look）
+    // 按词长降序排列，且仅在非 HTML 标签文本段中安全替换，防止多词高亮破坏 DOM
     if (words.length > 0) {
-      const sortedWords = words.sort((a, b) => b.word.length - a.word.length);
+      // 同词去重，自收词优先高亮
+      const wordMap = new Map();
+      words.forEach(w => {
+        const key = w.word.toLowerCase();
+        if (!wordMap.has(key) || !w.isTextbook) {
+          wordMap.set(key, w);
+        }
+      });
+      const sortedWords = Array.from(wordMap.values()).sort((a, b) => b.word.length - a.word.length);
+
       sortedWords.forEach(w => {
-        // 安全转义正则特殊符号
         const escaped = w.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         const regex = new RegExp(`\\b(${escaped})\\b`, 'gi');
-        content = content.replace(regex, `<span class="word-highlight" data-word="${w.word}">$1</span>`);
+        const cls = w.isTextbook ? 'word-highlight word-highlight-textbook' : 'word-highlight';
+        const safeWordAttr = this.escapeHTML(w.word);
+        // 仅替换标签外部的纯文本片段
+        html = html.split(/(<[^>]+>)/g).map(part => {
+          if (part.startsWith('<')) return part;
+          return part.replace(regex, `<span class="${cls}" data-word="${safeWordAttr}">$1</span>`);
+        }).join('');
       });
     }
 
-    bodyEl.innerHTML = content;
+    bodyEl.innerHTML = html;
 
     bodyEl.querySelectorAll('.word-highlight').forEach(span => {
       span.onclick = async (e) => {
@@ -251,7 +351,10 @@ class WordTraceApp {
       collocations: info.collocations || [],
       contextSentence: contextSentence,
       articleId: this.currentArticle ? this.currentArticle.id : null,
-      articleTitle: this.currentArticle ? this.currentArticle.title : '独立划词'
+      articleTitle: this.currentArticle ? this.currentArticle.title : '独立划词',
+      packId: this.currentArticle ? (this.currentArticle.packId || null) : null,
+      packShortName: this.currentArticle ? (this.currentArticle.packShortName || '') : '',
+      isTextbook: false
     };
 
     if (window.lucide) window.lucide.createIcons();
@@ -271,6 +374,23 @@ class WordTraceApp {
 
   async addBubbleWordToVocab() {
     if (!this.currentBubbleData) return;
+
+    // 防止同一篇课文里重复添加完全相同的词条
+    if (this.currentBubbleData.articleId) {
+      const existing = await window.wordTraceDB.getWordsByArticle(this.currentBubbleData.articleId);
+      const dup = existing.find(w => w.word.toLowerCase() === this.currentBubbleData.word.toLowerCase());
+      if (dup) {
+        const addBtn = document.getElementById('bubble-add-btn');
+        addBtn.innerHTML = `<i data-lucide="check" class="w-3.5 h-3.5"></i> ${dup.isTextbook ? '已在本单元课本词中' : '已在本篇词本中'}`;
+        if (window.lucide) window.lucide.createIcons();
+        setTimeout(() => {
+          this.closeBubble();
+          addBtn.innerHTML = '<i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> 收入生词本';
+        }, 800);
+        return;
+      }
+    }
+
     await window.wordTraceDB.addWord(this.currentBubbleData);
     
     const addBtn = document.getElementById('bubble-add-btn');
@@ -349,8 +469,61 @@ class WordTraceApp {
     }
   }
 
+  async populateReviewScopeFilter() {
+    const select = document.getElementById('review-scope-filter');
+    if (!select) return;
+    const prevVal = select.value || 'all';
+    const articles = await window.wordTraceDB.getArticles();
+    const packsMap = new Map();
+    articles.forEach(a => {
+      if (a.packId && !packsMap.has(a.packId)) {
+        packsMap.set(a.packId, a.packName || a.packId);
+      }
+    });
+
+    select.innerHTML = '<option value="all">全部待复习</option>';
+    packsMap.forEach((name, packId) => {
+      const opt = document.createElement('option');
+      opt.value = `pack:${packId}`;
+      opt.textContent = `📚 ${name}`;
+      select.appendChild(opt);
+    });
+    const sortedPackArts = articles
+      .filter(a => a.packId)
+      .sort((a, b) => (a.unitOrder ?? 999) - (b.unitOrder ?? 999));
+    sortedPackArts.forEach(a => {
+      const opt = document.createElement('option');
+      opt.value = `article:${a.id}`;
+      opt.textContent = `　└ ${a.title}`;
+      select.appendChild(opt);
+    });
+    if (articles.some(a => !a.packId)) {
+      const opt = document.createElement('option');
+      opt.value = 'custom';
+      opt.textContent = '✍️ 我的自建文章';
+      select.appendChild(opt);
+    }
+
+    const exists = Array.from(select.options).some(o => o.value === prevVal);
+    select.value = exists ? prevVal : 'all';
+  }
+
   async initReviewSession() {
-    this.currentReviewList = await window.wordTraceDB.getDueWords();
+    const allDue = await window.wordTraceDB.getDueWords();
+    const scopeEl = document.getElementById('review-scope-filter');
+    const scope = scopeEl ? scopeEl.value : 'all';
+
+    if (scope.startsWith('pack:')) {
+      const pid = scope.slice(5);
+      this.currentReviewList = allDue.filter(w => w.packId === pid);
+    } else if (scope.startsWith('article:')) {
+      const aid = Number(scope.slice(8));
+      this.currentReviewList = allDue.filter(w => w.articleId === aid);
+    } else if (scope === 'custom') {
+      this.currentReviewList = allDue.filter(w => !w.packId);
+    } else {
+      this.currentReviewList = allDue;
+    }
     this.currentReviewIndex = 0;
     this.isCardFlipped = false;
 
@@ -416,6 +589,15 @@ class WordTraceApp {
     // 正面
     document.getElementById('card-source').textContent = `📖 来自文章: 《${wordData.articleTitle || '无标题'}》`;
     document.getElementById('card-word').textContent = wordData.word;
+    const tbBadge = document.getElementById('card-textbook-badge');
+    if (tbBadge) {
+      if (wordData.isTextbook) {
+        tbBadge.textContent = wordData.packShortName ? `${wordData.packShortName}课本` : '课本';
+        tbBadge.classList.remove('hidden');
+      } else {
+        tbBadge.classList.add('hidden');
+      }
+    }
     document.getElementById('card-phonetic').textContent = wordData.phonetic || (wordData.word.includes(' ') ? '（短语搭配）' : '');
     
     // 语法关系展示
@@ -502,10 +684,51 @@ class WordTraceApp {
   }
 
   // ==================== 3. 单词本 ====================
+  async populateVocabBookFilter() {
+    const select = document.getElementById('vocab-book-filter');
+    if (!select) return;
+    const prevVal = select.value || 'all';
+    const articles = await window.wordTraceDB.getArticles();
+    const packsMap = new Map();
+    articles.forEach(a => {
+      if (a.packId && !packsMap.has(a.packId)) {
+        packsMap.set(a.packId, a.packName || a.packId);
+      }
+    });
+
+    select.innerHTML = '<option value="all">全部来源</option>';
+    packsMap.forEach((name, packId) => {
+      const opt = document.createElement('option');
+      opt.value = `pack:${packId}`;
+      opt.textContent = `📚 ${name}`;
+      select.appendChild(opt);
+    });
+    const sortedPackArts = articles
+      .filter(a => a.packId)
+      .sort((a, b) => (a.unitOrder ?? 999) - (b.unitOrder ?? 999));
+    sortedPackArts.forEach(a => {
+      const opt = document.createElement('option');
+      opt.value = `article:${a.id}`;
+      opt.textContent = `　└ ${a.title}`;
+      select.appendChild(opt);
+    });
+    if (articles.some(a => !a.packId)) {
+      const opt = document.createElement('option');
+      opt.value = 'custom';
+      opt.textContent = '✍️ 我的自建文章';
+      select.appendChild(opt);
+    }
+
+    const exists = Array.from(select.options).some(o => o.value === prevVal);
+    select.value = exists ? prevVal : 'all';
+  }
+
   async loadVocabList() {
+    await this.populateVocabBookFilter();
     const words = await window.wordTraceDB.getAllWords();
-    // 自动补全可能缺失英英释义或搭配的旧数据
+    // 仅对非教材旧数据且缺失释义的词条做轻量补全
     for (const w of words) {
+      if (w.isTextbook) continue;
       const needsEn = !w.enDef || w.enDef.trim() === '';
       const needsCol = !w.collocations || !Array.isArray(w.collocations) || w.collocations.length === 0;
       if (needsEn || needsCol) {
@@ -526,19 +749,42 @@ class WordTraceApp {
         }
       }
     }
-    this.renderVocabGrid(words);
+    this.allVocabCache = words;
+    this.filterVocab();
   }
 
   filterVocab() {
-    const query = document.getElementById('vocab-search').value.toLowerCase().trim();
-    window.wordTraceDB.getAllWords().then(words => {
-      const filtered = words.filter(w => 
-        w.word.toLowerCase().includes(query) || 
-        (w.definition && w.definition.toLowerCase().includes(query)) ||
-        (w.contextSentence && w.contextSentence.toLowerCase().includes(query))
-      );
+    const query = (document.getElementById('vocab-search')?.value || '').toLowerCase().trim();
+    const bookFilter = document.getElementById('vocab-book-filter')?.value || 'all';
+    const typeFilter = document.getElementById('vocab-type-filter')?.value || 'all';
+
+    const applyFilter = (words) => {
+      const filtered = words.filter(w => {
+        if (bookFilter.startsWith('pack:') && w.packId !== bookFilter.slice(5)) return false;
+        if (bookFilter.startsWith('article:') && w.articleId !== Number(bookFilter.slice(8))) return false;
+        if (bookFilter === 'custom' && w.packId) return false;
+
+        if (typeFilter === 'textbook' && !w.isTextbook) return false;
+        if (typeFilter === 'custom' && w.isTextbook) return false;
+
+        if (!query) return true;
+        return (
+          w.word.toLowerCase().includes(query) ||
+          (w.definition && w.definition.toLowerCase().includes(query)) ||
+          (w.contextSentence && w.contextSentence.toLowerCase().includes(query))
+        );
+      });
       this.renderVocabGrid(filtered);
-    });
+    };
+
+    if (this.allVocabCache && this.allVocabCache.length > 0) {
+      applyFilter(this.allVocabCache);
+    } else {
+      window.wordTraceDB.getAllWords().then(words => {
+        this.allVocabCache = words;
+        applyFilter(words);
+      });
+    }
   }
 
   renderVocabGrid(words) {
@@ -567,12 +813,13 @@ class WordTraceApp {
       card.innerHTML = `
         <div class="space-y-1.5">
           <div class="flex items-center justify-between">
-            <div class="flex items-center gap-2 flex-wrap">
+            <div class="flex items-center gap-1.5 flex-wrap">
               <span class="font-bold text-lg text-blue-600 dark:text-blue-400">${w.word}</span>
+              ${w.isTextbook ? `<span class="badge-textbook" title="教材课本预置生词">${w.packShortName ? w.packShortName + '课本' : '课本'}</span>` : (w.packId ? `<span class="badge-custom" title="阅读课文时自己划词收录">自收</span>` : '')}
               ${w.relationTag ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 font-medium">${w.relationTag}</span>` : ''}
               <span class="font-mono text-xs text-[var(--text-muted)]">${w.phonetic || ''}</span>
             </div>
-            <button onclick="window.dictEngine.speak('${w.word}')" class="p-1 rounded text-[var(--text-muted)] hover:text-blue-500">
+            <button onclick="window.dictEngine.speak('${w.word.replace(/'/g, "\\'")}')" class="p-1 rounded text-[var(--text-muted)] hover:text-blue-500">
               <i data-lucide="volume-2" class="w-4 h-4"></i>
             </button>
           </div>
@@ -610,7 +857,178 @@ class WordTraceApp {
     }
   }
 
-  // ==================== 4. 微信友好 .txt 导出与共读分享 ====================
+  // ==================== 4. 教材库 / 前置单词本 ====================
+  async loadTextbookPacks() {
+    const container = document.getElementById('packs-container');
+    if (!container) return;
+
+    try {
+      if (!this.packsManifest) {
+        const resp = await fetch('./packs/index.json');
+        if (!resp.ok) throw new Error('无法加载教材目录清单');
+        this.packsManifest = await resp.json();
+      }
+      const installedInfo = await window.wordTraceDB.getInstalledPacksInfo();
+      this.renderTextbookPacks(this.packsManifest, installedInfo);
+    } catch (err) {
+      container.innerHTML = `
+        <div class="p-6 text-center rounded-xl border border-red-200 bg-red-50/50 text-xs text-red-600">
+          加载教材库失败：${err.message}（若本地直接双击打开 HTML，请通过本地服务器或 GitHub Pages 访问）
+        </div>`;
+    }
+  }
+
+  renderTextbookPacks(manifest, installedInfo) {
+    const container = document.getElementById('packs-container');
+    container.innerHTML = '';
+
+    (manifest.grades || []).forEach(gradeGroup => {
+      const section = document.createElement('div');
+      section.className = 'space-y-3';
+
+      const gradeHeader = `
+        <div class="flex items-center gap-2">
+          <span class="w-1.5 h-5 rounded-full bg-blue-500 inline-block"></span>
+          <h3 class="font-bold text-base">${gradeGroup.label}</h3>
+        </div>
+      `;
+
+      const cardsHTML = (gradeGroup.books || []).map(book => {
+        const installed = installedInfo[book.packId];
+        const isAvailable = book.status === 'available';
+
+        if (!isAvailable) {
+          return `
+            <div class="bg-[var(--bg-surface)] p-5 rounded-2xl border border-dashed border-[var(--border-color)] opacity-75 flex flex-col justify-between gap-3">
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-sm text-[var(--text-muted)]">${book.name}</span>
+                  <span class="text-[10px] px-2 py-0.5 rounded-full bg-[var(--bg-muted)] text-[var(--text-muted)] font-medium">预留书位 · 即将上线</span>
+                </div>
+                <p class="text-xs text-[var(--text-muted)]">${book.edition}</p>
+                <p class="text-[11px] text-[var(--text-muted)]">${book.description || '后续更新后即可一键下载'}</p>
+              </div>
+              <button disabled class="btn btn-outline w-full text-xs py-2 opacity-50 cursor-not-allowed">
+                暂未开放
+              </button>
+            </div>
+          `;
+        }
+
+        if (installed) {
+          return `
+            <div class="bg-[var(--bg-surface)] p-5 rounded-2xl border-2 border-emerald-500/40 shadow-sm flex flex-col justify-between gap-4">
+              <div class="space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-bold text-base">${book.name}</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-semibold flex items-center gap-1">
+                    <i data-lucide="check-circle-2" class="w-3 h-3"></i> 已下载到本机
+                  </span>
+                </div>
+                <p class="text-xs text-[var(--text-muted)]">${book.edition}</p>
+                <p class="text-xs text-[var(--text-main)] leading-relaxed">${book.description}</p>
+                <div class="flex items-center gap-3 text-[11px] text-[var(--text-muted)] pt-1">
+                  <span>📖 ${installed.articleCount} 篇单元课文</span>
+                  <span>🔖 ${installed.wordCount} 词${installed.customWordCount > 0 ? `（含自收 ${installed.customWordCount}）` : ''}</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="app.openPackInReader('${book.packId}')" class="btn btn-primary flex-1 text-xs py-2">
+                  <i data-lucide="book-open" class="w-3.5 h-3.5"></i> 读课文
+                </button>
+                <button onclick="app.openPackInReview('${book.packId}')" class="btn btn-outline flex-1 text-xs py-2 border-blue-500 text-blue-600 hover:bg-blue-50">
+                  <i data-lucide="brain" class="w-3.5 h-3.5"></i> 背单词
+                </button>
+                <button onclick="app.removeTextbookPack('${book.packId}', '${book.name}')" title="从本机移除此教材" class="btn btn-outline text-xs py-2 px-2.5 text-red-500 hover:bg-red-50">
+                  <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="bg-[var(--bg-surface)] p-5 rounded-2xl border border-[var(--border-color)] shadow-sm flex flex-col justify-between gap-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-base">${book.name}</span>
+                <span class="badge-textbook">可离线下载</span>
+              </div>
+              <p class="text-xs text-[var(--text-muted)]">${book.edition}</p>
+              <p class="text-xs text-[var(--text-main)] leading-relaxed">${book.description}</p>
+              <div class="flex items-center gap-3 text-[11px] text-[var(--text-muted)] pt-1">
+                <span>📖 ${book.unitCount} 单元课文</span>
+                <span>🔖 ${book.wordCount} 个课本生词</span>
+              </div>
+            </div>
+            <button id="btn-download-${book.packId}" onclick="app.downloadTextbookPack('${book.packId}', '${book.file}')" class="btn btn-primary w-full text-xs py-2.5 shadow-sm">
+              <i data-lucide="download-cloud" class="w-4 h-4"></i> 下载到本机（离线背词）
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      section.innerHTML = `${gradeHeader}<div class="grid grid-cols-1 md:grid-cols-2 gap-4">${cardsHTML}</div>`;
+      container.appendChild(section);
+    });
+
+    if (window.lucide) window.lucide.createIcons();
+  }
+
+  async downloadTextbookPack(packId, filePath) {
+    const btn = document.getElementById(`btn-download-${packId}`);
+    if (btn) {
+      btn.disabled = true;
+      btn.innerHTML = '正在下载并写入本机词库...';
+    }
+    try {
+      const resp = await fetch(filePath);
+      if (!resp.ok) throw new Error('下载教材文件失败');
+      const packData = await resp.json();
+      const result = await window.wordTraceDB.importTextbookPack(packData);
+
+      await this.loadArticles();
+      await this.updateReviewBadge();
+      await this.loadTextbookPacks();
+
+      if (!result.alreadyInstalled) {
+        alert(`✅ 下载成功！已离线存入本机：\n• ${result.importedUnits} 篇单元课文\n• ${result.importedWords} 个课本生词（已带「课本」标识）\n\n现在可以点击「读课文」或「背单词」开始学习！`);
+      }
+    } catch (err) {
+      alert('下载教材失败：' + err.message);
+      await this.loadTextbookPacks();
+    }
+  }
+
+  async removeTextbookPack(packId, name) {
+    if (!confirm(`确定要从本机移除《${name}》吗？\n（将删除该教材的单元课文及关联生词与复习记录）`)) return;
+    await window.wordTraceDB.removeTextbookPack(packId);
+    if (this.currentArticle && this.currentArticle.packId === packId) {
+      this.currentArticle = null;
+    }
+    this.allVocabCache = [];
+    await this.loadArticles();
+    await this.updateReviewBadge();
+    await this.loadTextbookPacks();
+  }
+
+  async openPackInReader(packId) {
+    this.readerBookFilter = `pack:${packId}`;
+    this.switchTab('reader');
+    await this.loadArticles(true);
+  }
+
+  async openPackInReview(packId) {
+    this.switchTab('review');
+    await this.populateReviewScopeFilter();
+    const select = document.getElementById('review-scope-filter');
+    if (select) {
+      select.value = `pack:${packId}`;
+    }
+    await this.initReviewSession();
+  }
+
+  // ==================== 5. 微信友好 .txt 导出与共读分享 ====================
   async populateShareOptions() {
     const articles = await window.wordTraceDB.getArticles();
     const select = document.getElementById('share-book-select');

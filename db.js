@@ -51,7 +51,7 @@ class WordTraceDB {
   }
 
   // --- 文章操作 ---
-  async saveArticle(title, content) {
+  async saveArticle(title, content, meta = {}) {
     await this.init();
     return new Promise((resolve, reject) => {
       const tx = this.db.transaction(['articles'], 'readwrite');
@@ -60,7 +60,12 @@ class WordTraceDB {
         title: title || '未命名短文 ' + new Date().toLocaleDateString(),
         content: content.trim(),
         wordCount: (content.trim().match(/\b\w+\b/g) || []).length,
-        createdAt: new Date().toISOString()
+        packId: meta.packId || null,
+        packName: meta.packName || '',
+        packShortName: meta.packShortName || '',
+        unitKey: meta.unitKey || '',
+        unitOrder: typeof meta.unitOrder === 'number' ? meta.unitOrder : null,
+        createdAt: meta.createdAt || new Date().toISOString()
       };
       const req = store.add(article);
       req.onsuccess = () => resolve(req.result);
@@ -118,6 +123,9 @@ class WordTraceDB {
         contextSentence: wordData.contextSentence || '',
         articleId: Number(wordData.articleId) || null,
         articleTitle: wordData.articleTitle || '独立查词',
+        packId: wordData.packId || null,
+        packShortName: wordData.packShortName || '',
+        isTextbook: Boolean(wordData.isTextbook),
         createdAt: wordData.createdAt || new Date().toISOString()
       };
 
@@ -218,6 +226,106 @@ class WordTraceDB {
     });
   }
 
+  // --- 教材包管理 ---
+  async getInstalledPacksInfo() {
+    const articles = await this.getArticles();
+    const words = await this.getAllWords();
+    const info = {};
+    articles.forEach(a => {
+      if (!a.packId) return;
+      if (!info[a.packId]) {
+        info[a.packId] = {
+          packId: a.packId,
+          packName: a.packName || a.packId,
+          packShortName: a.packShortName || '',
+          articleCount: 0,
+          wordCount: 0,
+          customWordCount: 0
+        };
+      }
+      info[a.packId].articleCount += 1;
+    });
+    words.forEach(w => {
+      if (!w.packId || !info[w.packId]) return;
+      info[w.packId].wordCount += 1;
+      if (!w.isTextbook) info[w.packId].customWordCount += 1;
+    });
+    return info;
+  }
+
+  async importTextbookPack(packData) {
+    await this.init();
+    if (!packData || packData.exportType !== 'textbook_pack' || !Array.isArray(packData.units)) {
+      throw new Error('无效的教材数据包格式');
+    }
+
+    const installed = await this.getInstalledPacksInfo();
+    if (installed[packData.packId]) {
+      return { alreadyInstalled: true, packId: packData.packId };
+    }
+
+    let importedUnits = 0;
+    let importedWords = 0;
+
+    for (let i = 0; i < packData.units.length; i++) {
+      const unit = packData.units[i];
+      const articleId = await this.saveArticle(unit.title, unit.content, {
+        packId: packData.packId,
+        packName: packData.name,
+        packShortName: packData.shortName || '',
+        unitKey: unit.unitKey || '',
+        unitOrder: i
+      });
+      importedUnits += 1;
+
+      for (const w of (unit.words || [])) {
+        await this.addWord({
+          word: w.word,
+          phonetic: w.phonetic || '',
+          definition: w.definition || '',
+          enDef: w.enDef || '',
+          collocations: w.collocations || [],
+          relationTag: w.relationTag || '',
+          contextSentence: w.contextSentence || '',
+          articleId: articleId,
+          articleTitle: unit.title,
+          packId: packData.packId,
+          packShortName: packData.shortName || '',
+          isTextbook: true
+        });
+        importedWords += 1;
+      }
+    }
+
+    return { alreadyInstalled: false, packId: packData.packId, importedUnits, importedWords };
+  }
+
+  async removeTextbookPack(packId) {
+    await this.init();
+    const articles = await this.getArticles();
+    const words = await this.getAllWords();
+    const targetArticleIds = new Set(articles.filter(a => a.packId === packId).map(a => a.id));
+    const targetWordIds = words
+      .filter(w => w.packId === packId || targetArticleIds.has(w.articleId))
+      .map(w => w.id);
+
+    return new Promise((resolve, reject) => {
+      const tx = this.db.transaction(['articles', 'words', 'srs'], 'readwrite');
+      const artStore = tx.objectStore('articles');
+      const wordStore = tx.objectStore('words');
+      const srsStore = tx.objectStore('srs');
+
+      targetArticleIds.forEach(id => artStore.delete(id));
+      targetWordIds.forEach(id => {
+        wordStore.delete(id);
+        srsStore.delete(id);
+      });
+
+      tx.oncomplete = () => resolve({ removedArticles: targetArticleIds.size, removedWords: targetWordIds.length });
+      tx.onerror = () => reject(tx.error);
+    });
+  }
+
   // --- 全量导出数据 ---
   async exportAllData() {
     await this.init();
@@ -260,6 +368,7 @@ class WordTraceDB {
         collocations: w.collocations || [],
         relationTag: w.relationTag || '',
         contextSentence: w.contextSentence,
+        isTextbook: Boolean(w.isTextbook),
         createdAt: w.createdAt
       }))
     };

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wordtrace-v3';
+const CACHE_NAME = 'wordtrace-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const ASSETS = [
   './dict_core.js',
   './srs.js',
   './manifest.json',
+  './packs/index.json',
   './icon/icon192.png',
   './icon/icon512.png'
 ];

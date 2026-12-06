@@ -51,6 +51,10 @@
           <i data-lucide="bookmark" class="w-4 h-4"></i>
           <span>单词本</span>
         </button>
+        <button id="nav-packs" onclick="app.switchTab('packs')" class="nav-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all">
+          <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+          <span>教材库</span>
+        </button>
         <button id="nav-share" onclick="app.switchTab('share')" class="nav-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all">
           <i data-lucide="share-2" class="w-4 h-4"></i>
           <span class="hidden sm:inline">备份与分享</span>
@@ -83,14 +87,21 @@
         <!-- 左侧：文章列表与上传操作 -->
         <div class="lg:col-span-1 space-y-4">
           <div class="bg-[var(--bg-surface)] p-4 rounded-xl border border-[var(--border-color)] shadow-sm">
-            <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center justify-between mb-2.5">
               <h3 class="font-semibold text-sm flex items-center gap-2">
                 <i data-lucide="library" class="w-4 h-4 text-blue-500"></i>
-                我的文章 / 书籍
+                我的文章 / 课文
               </h3>
               <button onclick="app.openNewArticleModal()" class="text-xs bg-blue-600 hover:bg-blue-700 text-white px-2.5 py-1 rounded-md flex items-center gap-1 font-medium transition-colors">
                 <i data-lucide="plus" class="w-3.5 h-3.5"></i> 新增
               </button>
+            </div>
+
+            <!-- 按教材/自建筛选 -->
+            <div class="mb-2.5">
+              <select id="reader-book-filter" onchange="app.onReaderFilterChange()" class="w-full px-2.5 py-1.5 text-xs rounded-lg border border-[var(--border-color)] bg-[var(--bg-primary)] text-[var(--text-main)] focus:outline-none focus:border-blue-500">
+                <option value="all">全部文章与课文</option>
+              </select>
             </div>
             
             <!-- 文章列表容器 -->
@@ -116,9 +127,13 @@
               <div class="border-b border-[var(--border-color)] pb-4 mb-6 flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <h2 id="reading-title" class="text-2xl font-bold tracking-tight">请在左侧选择或新增文章</h2>
-                  <div id="reading-meta" class="text-xs text-[var(--text-muted)] mt-1 flex items-center gap-3">
+                  <div id="reading-meta" class="text-xs text-[var(--text-muted)] mt-1 flex flex-wrap items-center gap-3">
                     <span id="meta-date">等待载入...</span>
                     <span id="meta-words">0 words</span>
+                    <span id="meta-legend" class="hidden inline-flex items-center gap-2 text-[11px]">
+                      <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-blue-500/20 border-b-2 border-dotted border-blue-500 inline-block"></span>课本词</span>
+                      <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-yellow-200 border-b-2 border-yellow-400 inline-block"></span>自收词</span>
+                    </span>
                   </div>
                 </div>
                 <div id="reading-actions" class="hidden flex items-center gap-2">
@@ -149,13 +164,18 @@
     <section id="tab-review" class="tab-pane hidden">
       <div class="max-w-2xl mx-auto space-y-6">
         <!-- 进度与提示 -->
-        <div class="flex items-center justify-between text-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-sm">
           <div class="flex items-center gap-2">
             <i data-lucide="sparkles" class="w-4 h-4 text-amber-500"></i>
             <span class="font-semibold">艾宾浩斯间隔复习</span>
           </div>
-          <div id="review-counter" class="text-xs text-[var(--text-muted)] font-mono">
-            待复习: <span id="due-count" class="font-bold text-blue-600">0</span> 词
+          <div class="flex items-center gap-2">
+            <select id="review-scope-filter" onchange="app.initReviewSession()" class="px-2.5 py-1 text-xs rounded-lg border border-[var(--border-color)] bg-[var(--bg-surface)] text-[var(--text-main)] focus:outline-none focus:border-blue-500">
+              <option value="all">全部待复习</option>
+            </select>
+            <div id="review-counter" class="text-xs text-[var(--text-muted)] font-mono">
+              待复习: <span id="due-count" class="font-bold text-blue-600">0</span> 词
+            </div>
           </div>
         </div>
 
@@ -171,8 +191,9 @@
               
               <div class="text-center my-auto space-y-4 py-8">
                 <div class="flex flex-col items-center justify-center gap-1.5">
-                  <div class="flex items-center gap-2">
+                  <div class="flex items-center gap-2 flex-wrap justify-center">
                     <h2 id="card-word" class="text-4xl font-bold tracking-tight text-blue-600 dark:text-blue-400">Word</h2>
+                    <span id="card-textbook-badge" class="hidden badge-textbook">课本</span>
                     <button onclick="event.stopPropagation(); app.speakCurrentWord()" class="p-2 rounded-full hover:bg-[var(--bg-muted)] text-[var(--text-muted)] hover:text-blue-500 transition-colors">
                       <i data-lucide="volume-2" class="w-6 h-6"></i>
                     </button>
@@ -261,11 +282,19 @@
     <section id="tab-vocab" class="tab-pane hidden">
       <div class="space-y-4">
         <!-- 搜索与筛选 -->
-        <div class="flex flex-wrap items-center justify-between gap-3 bg-[var(--bg-surface)] p-4 rounded-xl border border-[var(--border-color)]">
-          <div class="relative flex-1 min-w-[200px]">
+        <div class="flex flex-wrap items-center justify-between gap-2.5 bg-[var(--bg-surface)] p-4 rounded-xl border border-[var(--border-color)]">
+          <div class="relative flex-1 min-w-[180px]">
             <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-[var(--text-muted)]"></i>
             <input type="text" id="vocab-search" oninput="app.filterVocab()" placeholder="搜索已保存的单词或例句..." class="w-full pl-9 pr-3 py-1.5 rounded-lg border border-[var(--border-color)] bg-[var(--bg-primary)] text-sm focus:outline-none focus:border-blue-500">
           </div>
+          <select id="vocab-book-filter" onchange="app.filterVocab()" class="px-2.5 py-1.5 text-xs rounded-lg border border-[var(--border-color)] bg-[var(--bg-primary)] text-[var(--text-main)] focus:outline-none focus:border-blue-500">
+            <option value="all">全部来源</option>
+          </select>
+          <select id="vocab-type-filter" onchange="app.filterVocab()" class="px-2.5 py-1.5 text-xs rounded-lg border border-[var(--border-color)] bg-[var(--bg-primary)] text-[var(--text-main)] focus:outline-none focus:border-blue-500">
+            <option value="all">全部词汇</option>
+            <option value="textbook">仅课本生词</option>
+            <option value="custom">仅自收生词</option>
+          </select>
           <div class="text-xs text-[var(--text-muted)]">
             累计收录：<span id="vocab-total-count" class="font-bold text-blue-600">0</span> 词
           </div>
@@ -285,7 +314,26 @@
       </div>
     </section>
 
-    <!-- ==================== 4. 微信备份与共读分享界面 (SHARE & BACKUP) ==================== -->
+    <!-- ==================== 4. 教材库 / 前置单词本界面 (TEXTBOOK PACKS) ==================== -->
+    <section id="tab-packs" class="tab-pane hidden">
+      <div class="max-w-4xl mx-auto space-y-6">
+        <div class="bg-gradient-to-r from-blue-500/10 to-indigo-500/10 border border-blue-500/20 rounded-2xl p-5">
+          <div class="flex items-center gap-2 text-blue-800 dark:text-blue-300 font-bold text-base">
+            <i data-lucide="graduation-cap" class="w-5 h-5 text-blue-600"></i>
+            <span>初中教材前置词书 · 按需下载到手机</span>
+          </div>
+          <p class="text-xs text-blue-700 dark:text-blue-400 mt-1.5 leading-relaxed">
+            选择需要的教材一键下载到本机浏览器离线保存。每单元拆分为独立课文，自带课本核心生词（带「课本」标识）并匹配课文原句；阅读时你也可以继续划词补充，新词会自动归入对应单元的单词本。
+          </p>
+        </div>
+
+        <div id="packs-container" class="space-y-6">
+          <div class="text-center py-12 text-xs text-[var(--text-muted)]">正在加载教材书架...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. 微信备份与共读分享界面 (SHARE & BACKUP) ==================== -->
     <section id="tab-share" class="tab-pane hidden">
       <div class="max-w-3xl mx-auto space-y-6">
         
