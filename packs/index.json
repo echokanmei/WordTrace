@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-12-06",
+  "grades": [
+    {
+      "grade": 7,
+      "label": "七年级",
+      "books": [
+        {
+          "packId": "fltrp-7a",
+          "name": "七年级上册",
+          "shortName": "七上",
+          "edition": "外研版 (2024秋新课标)",
+          "status": "available",
+          "file": "./packs/fltrp-7a.json",
+          "unitCount": 7,
+          "wordCount": 288,
+          "description": "含 Starter + Unit 1~6 全部精读课文与 288 个课本核心生词"
+        },
+        {
+          "packId": "fltrp-7b",
+          "name": "七年级下册",
+          "shortName": "七下",
+          "edition": "外研版 (2022新课标修订)",
+          "status": "coming_soon",
+          "file": "./packs/fltrp-7b.json",
+          "unitCount": 0,
+          "wordCount": 0,
+          "description": "即将上线 · 敬请期待"
+        }
+      ]
+    },
+    {
+      "grade": 8,
+      "label": "八年级",
+      "books": [
+        {
+          "packId": "fltrp-8a",
+          "name": "八年级上册",
+          "shortName": "八上",
+          "edition": "外研版 (2025秋)",
+          "status": "coming_soon",
+          "file": "./packs/fltrp-8a.json",
+          "unitCount": 0,
+          "wordCount": 0,
+          "description": "预留书位 · 即将上线"
+        },
+        {
+          "packId": "fltrp-8b",
+          "name": "八年级下册",
+          "shortName": "八下",
+          "edition": "外研版 (2026春)",
+          "status": "coming_soon",
+          "file": "./packs/fltrp-8b.json",
+          "unitCount": 0,
+          "wordCount": 0,
+          "description": "预留书位 · 即将上线"
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "label": "九年级",
+      "books": [
+        {
+          "packId": "fltrp-9a",
+          "name": "九年级上册",
+          "shortName": "九上",
+          "edition": "外研版 (2022新课标修订)",
+          "status": "coming_soon",
+          "file": "./packs/fltrp-9a.json",
+          "unitCount": 0,
+          "wordCount": 0,
+          "description": "预留书位 · 即将上线"
+        },
+        {
+          "packId": "fltrp-9b",
+          "name": "九年级下册",
+          "shortName": "九下",
+          "edition": "外研版 (2022新课标修订)",
+          "status": "coming_soon",
+          "file": "./packs/fltrp-9b.json",
+          "unitCount": 0,
+          "wordCount": 0,
+          "description": "预留书位 · 即将上线"
+        }
+      ]
+    }
+  ]
+}

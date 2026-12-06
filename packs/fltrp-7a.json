@@ -1,0 +1,3359 @@
+{
+  "app": "WordTrace",
+  "version": "1.0",
+  "exportType": "textbook_pack",
+  "packId": "fltrp-7a",
+  "name": "外研版 七年级上册 (2024秋)",
+  "shortName": "七上",
+  "grade": 7,
+  "semester": "上册",
+  "edition": "外研版 2024秋新课标",
+  "unitCount": 7,
+  "wordCount": 288,
+  "units": [
+    {
+      "unitKey": "Starter",
+      "title": "七上 Starter · Welcome to junior high!",
+      "content": "【Part 1】Know your school\n\nThis is your new school. There are three buildings and a playground. It's not big, but it is beautiful. Let's go around the school together!\n\nThis is the teaching building. It has three floors. There are 30 classrooms on the first and second floors. And there are 10 science labs and eight computer labs on the third floor.\n\nThis is our library. It has got many books. There are also reading rooms. We can read and study here.\n\nThis is our playground. We do morning exercises here. After school, we come to run or play football here.\n\nThis is our dining hall. It's not big, but the food is good.\n\n【Part 2】Get to know each other\n\nGood morning, everyone! Welcome to junior high. I'm Mr Pan, your English teacher. I'm so happy to meet you all. I like playing the piano, reading books and travelling. And I love working with students. This year, we'll explore the world of English together. It'll be a lot of fun! Now, it's your turn to introduce yourselves. Please tell us your name and your hobby. Who wants to go first?\n\nHello everyone! My name is Zhu Xiaomeng. I'm thirteen years old. My birthday is in May. I love sports very much. I like running, playing football and swimming. I'm a bit nervous now, but I'm also happy to meet you. I want to make friends with you all!",
+      "words": [
+        {
+          "word": "ready",
+          "phonetic": "/ˈredi/",
+          "definition": "adj. 准备好（做某事）的",
+          "enDef": "Prepared for what one is about to do or experience; equipped or supplied with what is needed for some act or event; prepared for immediate movement or action; as, the troops are re...",
+          "collocations": [
+            "a very ready person/thing",
+            "ready condition"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "textbook",
+          "phonetic": "/ˈtekstbʊk/",
+          "definition": "n. 教科书，教材，课本",
+          "enDef": "",
+          "collocations": [
+            "the textbook of sth.",
+            "major textbook"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "eraser",
+          "phonetic": "/ɪˈreɪzə/",
+          "definition": "n. 橡皮",
+          "enDef": "One who, or that which, erases; esp., a sharp instrument or a piece of rubber used to erase writings, drawings, etc.",
+          "collocations": [
+            "the eraser of sth.",
+            "major eraser"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "junior high",
+          "phonetic": "",
+          "definition": "初级中学",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Welcome to junior high.",
+          "isTextbook": true
+        },
+        {
+          "word": "geography",
+          "phonetic": "/dʒiˈɒɡrəfi/",
+          "definition": "n. 地理",
+          "enDef": "The science which treats of the world and its inhabitants; a description of the earth, or a portion of the earth, including its structure, fetures, products, political divisions, a...",
+          "collocations": [
+            "the geography of sth.",
+            "major geography"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "biology",
+          "phonetic": "/baɪˈɒlədʒi/",
+          "definition": "n. 生物",
+          "enDef": "The science of life; that branch of knowledge which treats of living matter as distinct from matter which is not living; the study of living tissue. It has to do with the origin, s...",
+          "collocations": [
+            "the biology of sth.",
+            "major biology"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "history",
+          "phonetic": "/ˈhɪstəri/",
+          "definition": "n. 历史",
+          "enDef": "A learning or knowing by inquiry; the knowledge of facts and events, so obtained; hence, a formal statement of such information; a narrative; a description; a written record; as, t...",
+          "collocations": [
+            "the history of sth.",
+            "major history"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "grey",
+          "phonetic": "/ɡreɪ/",
+          "definition": "adj. 灰色的",
+          "enDef": "See Gray (the correct orthography).",
+          "collocations": [
+            "a very grey person/thing",
+            "grey condition"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "jacket",
+          "phonetic": "/ˈdʒækɪt/",
+          "definition": "n. 夹克，短上衣",
+          "enDef": "A short upper garment, extending downward to the hips; a short coat without skirts. 2. An outer covering for anything, esp. a covering of some nonconducting material such as wood o...",
+          "collocations": [
+            "the jacket of sth.",
+            "major jacket"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "red scarf",
+          "phonetic": "",
+          "definition": "红领巾",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "T-shirt",
+          "phonetic": "/ˈtiː ʃɜːt/",
+          "definition": "n. T恤衫，短袖运动衫",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "uniform",
+          "phonetic": "/ˈjuːnəfɔːm/",
+          "definition": "n. 制服",
+          "enDef": "Having always the same form, manner, or degree; not varying or variable; unchanging; consistent; equable; homogenous; as, the dress of the Asiatics has been uniform from early ages...",
+          "collocations": [
+            "the uniform of sth.",
+            "major uniform"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "school uniform",
+          "phonetic": "",
+          "definition": "校服",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "of course",
+          "phonetic": "",
+          "definition": "当然",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "forget",
+          "phonetic": "/fəˈɡet/",
+          "definition": "v. 忘记，遗忘",
+          "enDef": "To lose the remembrance of; to let go from the memory; to cease to have in mind; not to think of; also, to lose the power of; to cease from doing. Bless the Lord, O my soul, and fo...",
+          "collocations": [
+            "forget sth.",
+            "forget with care"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "teaching building",
+          "phonetic": "",
+          "definition": "教学楼",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "This is the teaching building.",
+          "isTextbook": true
+        },
+        {
+          "word": "dining hall",
+          "phonetic": "",
+          "definition": "食堂",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "This is our dining hall.",
+          "isTextbook": true
+        },
+        {
+          "word": "together",
+          "phonetic": "/təˈɡeðə/",
+          "definition": "adv. 一起，共同，一齐，一块儿",
+          "enDef": "In company or association with respect to place or time; as, to live together in one house; to live together in the same age; they walked together to the town. Soldiers can never s...",
+          "collocations": [
+            "the together of sth.",
+            "major together"
+          ],
+          "contextSentence": "Let's go around the school together!",
+          "isTextbook": true
+        },
+        {
+          "word": "lab",
+          "phonetic": "/læb/",
+          "definition": "n. 实验室",
+          "enDef": "To prate; to gossip; to babble; to blab. [Obs.] Chaucer.",
+          "collocations": [],
+          "contextSentence": "And there are 10 science labs and eight computer labs on the third floor.",
+          "isTextbook": true
+        },
+        {
+          "word": "start",
+          "phonetic": "/stɑːt/",
+          "definition": "v. 开始",
+          "enDef": "To leap; to jump. [Obs.] 2. To move suddenly, as with a spring or leap, from surprise, pain, or other sudden feeling or emotion, or by a voluntary act. And maketh him out of his sl...",
+          "collocations": [
+            "start sth.",
+            "start with care"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "each other",
+          "phonetic": "",
+          "definition": "互相，彼此",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "everyone",
+          "phonetic": "/ˈevriwʌn/",
+          "definition": "pron. 每个人，人人",
+          "enDef": "Everybody; -- commonly separated, every one.",
+          "collocations": [
+            "the everyone of sth.",
+            "major everyone"
+          ],
+          "contextSentence": "Good morning, everyone!",
+          "isTextbook": true
+        },
+        {
+          "word": "explore",
+          "phonetic": "/ɪkˈsplɔː/",
+          "definition": "v. 探索；探讨，探究",
+          "enDef": "To seek for or after; to strive to attain by search; to look wisely and carefully for. [Obs.] Explores the lost, the wandering sheep directs. Pope. 2. To search through or into; to...",
+          "collocations": [
+            "explore sth.",
+            "explore with care"
+          ],
+          "contextSentence": "This year, we'll explore the world of English together.",
+          "isTextbook": true
+        },
+        {
+          "word": "fun",
+          "phonetic": "/fʌn/",
+          "definition": "n. 乐趣",
+          "enDef": "Sport; merriment; frolicsome amusement. \"Oddity, frolic, and fun.\" Goldsmith. To make fan of, to hold up to, or turn into, ridicule.",
+          "collocations": [
+            "the fun of sth.",
+            "major fun"
+          ],
+          "contextSentence": "It'll be a lot of fun!",
+          "isTextbook": true
+        },
+        {
+          "word": "introduce",
+          "phonetic": "/ˌɪntrəˈdjuːs/",
+          "definition": "v. 介绍",
+          "enDef": "To lead or bring in; to conduct or usher in; as, to introduce a person into a drawing-room. 2. To put (something into a place); to insert; as, to introduce the finger, or a probe. ...",
+          "collocations": [
+            "introduce sth.",
+            "introduce with care"
+          ],
+          "contextSentence": "Now, it's your turn to introduce yourselves.",
+          "isTextbook": true
+        },
+        {
+          "word": "yourself",
+          "phonetic": "/jɔːˈself/",
+          "definition": "pron. (pl. yourselves) 你自己",
+          "enDef": "An emphasized or reflexive form of the pronoun of the second person; -- used as a subject commonly with you; as, you yourself shall see it; also, alone in the predicate, either in ...",
+          "collocations": [],
+          "contextSentence": "Now, it's your turn to introduce yourselves.",
+          "isTextbook": true
+        },
+        {
+          "word": "hobby",
+          "phonetic": "/ˈhɒbi/",
+          "definition": "n. 业余爱好，嗜好",
+          "enDef": "A small, strong-winged European falcon (Falco subbuteo), formerly trained for hawking.",
+          "collocations": [
+            "the hobby of sth.",
+            "major hobby"
+          ],
+          "contextSentence": "Please tell us your name and your hobby.",
+          "isTextbook": true
+        },
+        {
+          "word": "a bit",
+          "phonetic": "",
+          "definition": "有点儿，稍微",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "I'm a bit nervous now, but I'm also happy to meet you.",
+          "isTextbook": true
+        },
+        {
+          "word": "nervous",
+          "phonetic": "/ˈnɜːvəs/",
+          "definition": "adj. 神经紧张的；焦虑不安的",
+          "enDef": "possessing nerve; sinewy; strong; vigorous. \"Nervous arms.\" Pope. 2. Possessing or manifesting vigor of mind; characterized by strength in sentiment or style; forcible; spirited; a...",
+          "collocations": [
+            "a very nervous person/thing",
+            "nervous condition"
+          ],
+          "contextSentence": "I'm a bit nervous now, but I'm also happy to meet you.",
+          "isTextbook": true
+        },
+        {
+          "word": "join",
+          "phonetic": "/dʒɔɪn/",
+          "definition": "v. 成为 …… 的一员，加入",
+          "enDef": "To bring together, literally or figuratively; to place in contact; to connect; to couple; to unite; to combine; to associate; to add; to append. Woe unto them that join house to ho...",
+          "collocations": [
+            "join sth.",
+            "join with care"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "team",
+          "phonetic": "/tiːm/",
+          "definition": "n.（游戏或体育比赛的）队",
+          "enDef": "A group of young animals, especially of young ducks; a brood; a litter. A team of ducklings about her. Holland. 2. Hence, a number of animals moving together. A long team of snowy ...",
+          "collocations": [
+            "the team of sth.",
+            "major team"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "take part in",
+          "phonetic": "",
+          "definition": "参加，参与",
+          "enDef": "to be involved in an activity with other people.",
+          "collocations": [
+            "take part in activities (参加活动)",
+            "take part in a competition (参加竞赛)"
+          ],
+          "contextSentence": "（外研版七年级上册 Starter 课本重点词汇）",
+          "isTextbook": true
+        }
+      ]
+    },
+    {
+      "unitKey": "Unit 1",
+      "title": "七上 Unit 1 · A new start",
+      "content": "【Reading 1】The first lesson\n\nOur English teacher Ms Chen writes the sentence on the blackboard and says, \"Please write this down.\"\n\nWe start to write. I write down the first word and stop.\n\n\"That's not right. But is it OK to point out the mistake? Is that polite, in the first lesson?\" Questions jump into my mind.\n\n\"Why aren't you writing, Wang Han?\"\n\nI look up at Ms Chen. My eyes meet hers. My mouth feels dry.\n\nBut then I think about the meaning of the sentence. I put up my hand.\n\n\"Ms Chen, there's a mistake,\" I say. \"That sentence is from Confucius, not from Mencius.\"\n\n\"Well done, Wang Han. In fact, this is my first lesson for all of you. You are now in junior high school. Learning will be more difficult. You need to think more in your learning. Please always remember this.\"\n\nThat's really an important lesson!\n\n【Reading 2】Before your journey starts\n\nDad: Mia, how do you feel about your first day in junior high tomorrow?\nMia: Well, I'm a little nervous.\nMum: Don't worry. We've got something for you! Look!\nMia: A paper boat?\nDad: Yes, and it's also a letter from Mum and me. We want to share some thoughts with you.\nMia: Oh, thank you!\n\nDear Mia,\n\nTime flies! You are now in junior high! Are you ready for your new life?\n\nPrimary school is like a small pool. Your boat is safe there. Dad and Mum can protect it from winds. But junior high is like a river. It is wide and the water moves fast. You will face new problems. We are still here to help. But sometimes you have to sail your boat by yourself. Just try your best and work hard. You will go through storms towards the sea.\n\nWe hope this letter helps you in the coming years!\n\nWith love,\nDad and Mum",
+      "words": [
+        {
+          "word": "without",
+          "phonetic": "/wɪðˈaʊt/",
+          "definition": "prep. 缺乏，没有",
+          "enDef": "On or at the outside of; out of; not within; as, without doors. Without the gate Some drive the cars, and some the coursers rein. Dryden. 2. Out of the limits of; out of reach of; ...",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Unit 1 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "sentence",
+          "phonetic": "/ˈsentəns/",
+          "definition": "n. 句子",
+          "enDef": "Sense; meaning; significance. [Obs.] Tales of best sentence and most solace. Chaucer. The discourse itself, voluble enough, and full of sentence. Milton. 2. (a) An opinion; a decis...",
+          "collocations": [
+            "the sentence of sth.",
+            "major sentence"
+          ],
+          "contextSentence": "Our English teacher Ms Chen writes the sentence on the blackboard and says, \"Please write this down.\"",
+          "isTextbook": true
+        },
+        {
+          "word": "point out",
+          "phonetic": "",
+          "definition": "指出，指明",
+          "enDef": "to direct attention to someone or something by speaking or gesturing.",
+          "collocations": [
+            "point out errors (指出错误)",
+            "as pointed out above (正如上文指出)"
+          ],
+          "contextSentence": "But is it OK to point out the mistake?",
+          "isTextbook": true
+        },
+        {
+          "word": "mistake",
+          "phonetic": "/məˈsteɪk/",
+          "definition": "n. 错误",
+          "enDef": "To take or choose wrongly. [Obs. or R.] Shak. 2. To take in a wrong sense; to misunderstand misapprehend, or misconceive; as, to mistake a remark; to mistake one's meaning. Locke. ...",
+          "collocations": [
+            "the mistake of sth.",
+            "major mistake"
+          ],
+          "contextSentence": "But is it OK to point out the mistake?",
+          "isTextbook": true
+        },
+        {
+          "word": "polite",
+          "phonetic": "/pəˈlaɪt/",
+          "definition": "adj. 有礼貌的，客气的",
+          "enDef": "Smooth; polished. [Obs.] Rays of light falling on a polite surface. Sir I. Newton. 2. Smooth and refined in behavior or manners; well bred; courteous; complaisant; obliging; civil....",
+          "collocations": [
+            "a very polite person/thing",
+            "polite condition"
+          ],
+          "contextSentence": "Is that polite, in the first lesson?\" Questions jump into my mind.",
+          "isTextbook": true
+        },
+        {
+          "word": "mind",
+          "phonetic": "/maɪnd/",
+          "definition": "n. 头脑；思想，思维",
+          "enDef": "The intellectual or rational faculty in man; the understanding; the intellect; the power that conceives, judges, or reasons; also, the entire spiritual nature; the soul; -- often i...",
+          "collocations": [
+            "the mind of sth.",
+            "major mind"
+          ],
+          "contextSentence": "Is that polite, in the first lesson?\" Questions jump into my mind.",
+          "isTextbook": true
+        },
+        {
+          "word": "hers",
+          "phonetic": "/hɜːz/",
+          "definition": "pron. 她的",
+          "enDef": "See the Note under Her, pr.",
+          "collocations": [
+            "the hers of sth.",
+            "major hers"
+          ],
+          "contextSentence": "My eyes meet hers.",
+          "isTextbook": true
+        },
+        {
+          "word": "dry",
+          "phonetic": "/draɪ/",
+          "definition": "adj. 干的，干燥的",
+          "enDef": "Free from moisture; having little humidity or none; arid; not wet or moist; deficient in the natural or normal supply of moisture, as rain or fluid of any kind; -- said especially:...",
+          "collocations": [
+            "a very dry person/thing",
+            "dry condition"
+          ],
+          "contextSentence": "My mouth feels dry.",
+          "isTextbook": true
+        },
+        {
+          "word": "meaning",
+          "phonetic": "/ˈmiːnɪŋ/",
+          "definition": "n. 意义，意思，含义",
+          "enDef": "That which is meant or intended; intent; purpose; aim; object; as, a mischievous meaning was apparent. If there be any good meaning towards you. Shak. 2. That which is signified, w...",
+          "collocations": [
+            "the meaning of sth.",
+            "major meaning"
+          ],
+          "contextSentence": "But then I think about the meaning of the sentence.",
+          "isTextbook": true
+        },
+        {
+          "word": "fact",
+          "phonetic": "/fækt/",
+          "definition": "n. 事实；真相",
+          "enDef": "A doing, making, or preparing. [Obs.] A project for the fact and vending Of a new kind of fucus, paint for ladies. B. Jonson. 2. An effect produced or achieved; anything done or th...",
+          "collocations": [
+            "the fact of sth.",
+            "major fact"
+          ],
+          "contextSentence": "In fact, this is my first lesson for all of you.",
+          "isTextbook": true
+        },
+        {
+          "word": "in fact",
+          "phonetic": "",
+          "definition": "事实上",
+          "enDef": "actually; in reality or truth.",
+          "collocations": [
+            "in fact, it is much simpler (实际上要简单得多)"
+          ],
+          "contextSentence": "In fact, this is my first lesson for all of you.",
+          "isTextbook": true
+        },
+        {
+          "word": "need",
+          "phonetic": "/niːd/",
+          "definition": "v. 需要",
+          "enDef": "A state that requires supply or relief; pressing occasion for something; necessity; urgent want. And the city had no need of the sun. Rev. xxi. 23. I have no need to beg. Shak. Be ...",
+          "collocations": [
+            "the need of sth.",
+            "major need"
+          ],
+          "contextSentence": "You need to think more in your learning.",
+          "isTextbook": true
+        },
+        {
+          "word": "remember",
+          "phonetic": "/rɪˈmembə/",
+          "definition": "v. 记住，记得",
+          "enDef": "To have ( a notion or idea) come into the mind again, as previously perceived, known, or felt; to have a renewed apprehension of; to bring to mind again; to think of again; to reco...",
+          "collocations": [
+            "remember sth.",
+            "remember with care"
+          ],
+          "contextSentence": "Please always remember this.\"",
+          "isTextbook": true
+        },
+        {
+          "word": "really",
+          "phonetic": "/ˈrɪəli/",
+          "definition": "adv. 确实地，的确",
+          "enDef": "Royally. [Obs.] Chaucer.",
+          "collocations": [],
+          "contextSentence": "That's really an important lesson!",
+          "isTextbook": true
+        },
+        {
+          "word": "important",
+          "phonetic": "/ɪmˈpɔːtənt/",
+          "definition": "adj. 重要的，重大的",
+          "enDef": "Full of, or burdened by, import; charged with great interests; restless; anxious. [Obs.] Thou hast strength as much As serves to execute a mind very important. Chapman. 2. Carrying...",
+          "collocations": [
+            "a very important person/thing",
+            "important condition"
+          ],
+          "contextSentence": "That's really an important lesson!",
+          "isTextbook": true
+        },
+        {
+          "word": "plan",
+          "phonetic": "/plæn/",
+          "definition": "v. 计划",
+          "enDef": "A draught or form; properly, a representation drawn on a plane, as a map or a chart; especially, a top view, as of a machine, or the representation or delineation of a horizontal s...",
+          "collocations": [
+            "the plan of sth.",
+            "major plan"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 1 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "problem",
+          "phonetic": "/ˈprɒbləm/",
+          "definition": "n. 问题，难题；困难",
+          "enDef": "A question proposed for solution; a matter stated for examination or proof; hence, a matter difficult of solution or settlement; a doubtful case; a question involving doubt. Bacon....",
+          "collocations": [
+            "solve a problem (解决问题)",
+            "face a problem (面临问题)",
+            "cause a problem (引发问题)"
+          ],
+          "contextSentence": "You will face new problems.",
+          "isTextbook": true
+        },
+        {
+          "word": "homework",
+          "phonetic": "/ˈhəʊmwɜːk/",
+          "definition": "n. 家庭作业，功课",
+          "enDef": "",
+          "collocations": [
+            "the homework of sth.",
+            "major homework"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 1 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "task",
+          "phonetic": "/tɑːsk/",
+          "definition": "n. 工作，任务",
+          "enDef": "Labor or study imposed by another, often in a definite quantity or amount. Ma task of servile toil. Milton. Each morning sees some task begin, Each evening sees it close. Longfello...",
+          "collocations": [
+            "the task of sth.",
+            "major task"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 1 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "project",
+          "phonetic": "/ˈprɒdʒekt/",
+          "definition": "n.（学校的）课题，研究项目",
+          "enDef": "The place from which a thing projects, or starts forth. [Obs.] Holland. 2. That which is projected or designed; something intended or devised; a scheme; a design; a plan. Vented mu...",
+          "collocations": [
+            "the project of sth.",
+            "major project"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 1 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "advice",
+          "phonetic": "/ədˈvaɪs/",
+          "definition": "n. 意见，建议；忠告，劝告",
+          "enDef": "An opinion recommended or offered, as worthy to be followed; counsel. We may give advice, but we can not give conduct. Franklin. 2. Deliberate consideration; knowledge. [Obs.] How ...",
+          "collocations": [
+            "the advice of sth.",
+            "major advice"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 1 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "journey",
+          "phonetic": "/ˈdʒɜːni/",
+          "definition": "n. 旅行，旅程；历程，过程",
+          "enDef": "The travel or work of a day. [Obs.] Chaucer. We have yet large day, for scarce the sun Hath finished half his journey. Milton. 2. Travel or passage from one place to another; hence...",
+          "collocations": [
+            "the journey of sth.",
+            "major journey"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 1 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "something",
+          "phonetic": "/ˈsʌmθɪŋ/",
+          "definition": "pron. 某物；某事；某些东西",
+          "enDef": "Anything unknown, undetermined, or not specifically designated; a certain indefinite thing; an indeterminate or unknown event; an unspecified task, work, or thing. There is somethi...",
+          "collocations": [],
+          "contextSentence": "We've got something for you!",
+          "isTextbook": true
+        },
+        {
+          "word": "thought",
+          "phonetic": "/θɔːt/",
+          "definition": "n. 意见，主意，观点",
+          "enDef": "imp. & p. p. of Think.",
+          "collocations": [
+            "the thought of sth.",
+            "major thought"
+          ],
+          "contextSentence": "We want to share some thoughts with you.",
+          "isTextbook": true
+        },
+        {
+          "word": "life",
+          "phonetic": "/laɪf/",
+          "definition": "n. 生活",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Are you ready for your new life?",
+          "isTextbook": true
+        },
+        {
+          "word": "primary school",
+          "phonetic": "",
+          "definition": "小学",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Primary school is like a small pool.",
+          "isTextbook": true
+        },
+        {
+          "word": "pool",
+          "phonetic": "/puːl/",
+          "definition": "n. 水塘，水洼",
+          "enDef": "A small and rather deep collection of (usually) fresh water, as one supplied by a spring, or occurring in the course of a stream; a reservoir for water; as, the pools of Solomon. W...",
+          "collocations": [
+            "the pool of sth.",
+            "major pool"
+          ],
+          "contextSentence": "Primary school is like a small pool.",
+          "isTextbook": true
+        },
+        {
+          "word": "protect",
+          "phonetic": "/prəˈtekt/",
+          "definition": "v. 保护；防护",
+          "enDef": "To cover or shield from danger or injury; to defend; to guard; to preserve in safety; as, a father protects his children. The gods of Greece protect you! Shak. Syn. -- To guard; sh...",
+          "collocations": [
+            "protect sth.",
+            "protect with care"
+          ],
+          "contextSentence": "Dad and Mum can protect it from winds.",
+          "isTextbook": true
+        },
+        {
+          "word": "wind",
+          "phonetic": "/wɪnd/",
+          "definition": "n. 风",
+          "enDef": "To turn completely, or with repeated turns; especially, to turn about something fixed; to cause to form convolutions about anything; to coil; to twine; to twist; to wreathe; as, to...",
+          "collocations": [
+            "the wind of sth.",
+            "major wind"
+          ],
+          "contextSentence": "Dad and Mum can protect it from winds.",
+          "isTextbook": true
+        },
+        {
+          "word": "wide",
+          "phonetic": "/waɪd/",
+          "definition": "adj. 宽的，宽阔的",
+          "enDef": "Having considerable distance or extent between the sides; spacious across; much extended in a direction at right angles to that of length; not narrow; broad; as, wide cloth; a wide...",
+          "collocations": [
+            "a very wide person/thing",
+            "wide condition"
+          ],
+          "contextSentence": "It is wide and the water moves fast.",
+          "isTextbook": true
+        },
+        {
+          "word": "sail",
+          "phonetic": "/seɪl/",
+          "definition": "v. 驾驶（船只）",
+          "enDef": "An extent of canvas or other fabric by means of which the wind is made serviceable as a power for propelling vessels through the water. Behoves him now both sail and oar. Milton. 2...",
+          "collocations": [
+            "the sail of sth.",
+            "major sail"
+          ],
+          "contextSentence": "But sometimes you have to sail your boat by yourself.",
+          "isTextbook": true
+        },
+        {
+          "word": "through",
+          "phonetic": "/θruː/",
+          "definition": "prep. 从一端至 另一端，穿过，通过",
+          "enDef": "From end to end of, or from side to side of; from one surface or limit of, to the opposite; into and out of at the opposite, or at another, point; as, to bore through a piece of ti...",
+          "collocations": [],
+          "contextSentence": "You will go through storms towards the sea.",
+          "isTextbook": true
+        },
+        {
+          "word": "storm",
+          "phonetic": "/stɔːm/",
+          "definition": "n. 暴风雨（雪）",
+          "enDef": "A violent disturbance of the atmosphere, attended by wind, rain, snow, hail, or thunder and lightning; hence, often, a heavy fall of rain, snow, or hail, whether accompanied with w...",
+          "collocations": [
+            "the storm of sth.",
+            "major storm"
+          ],
+          "contextSentence": "You will go through storms towards the sea.",
+          "isTextbook": true
+        },
+        {
+          "word": "towards",
+          "phonetic": "/təˈwɔːdz/",
+          "definition": "prep. 向着，朝着（某个方向）",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "You will go through storms towards the sea.",
+          "isTextbook": true
+        },
+        {
+          "word": "hope",
+          "phonetic": "/həʊp/",
+          "definition": "v. 希望，期望，指望",
+          "enDef": "A sloping plain between mountain ridges. [Obs.] 2. A small bay; an inlet; a haven. [Scot.] Jamieson.",
+          "collocations": [
+            "the hope of sth.",
+            "major hope"
+          ],
+          "contextSentence": "We hope this letter helps you in the coming years!",
+          "isTextbook": true
+        }
+      ]
+    },
+    {
+      "unitKey": "Unit 2",
+      "title": "七上 Unit 2 · More than fun",
+      "content": "【Reading 1】Rock music meets the erhu\n\nRock music is coming out of my computer. As a rock music lover, I play the electric guitar in the school band. Sometimes I write songs and share them online. There is so much fun in music.\n\nRight at this moment, the sound of Grandpa's erhu cuts in. Yes, music is also my grandpa's hobby. But it's a different kind of music. He likes playing the erhu in the park with his friends. They sing Beijing opera together. There are many fans of them.\n\nAn idea suddenly hits me: \"Why don't we put our music together? I can write a song for us.\"\n\n\"Grandpa!\" I rush into his room...\n\nThere is an art festival every autumn in my school. I decide to take part in it with Grandpa this year. After a week's practice, we are on the stage. I nod to Grandpa and we fire up our instruments. Everybody moves with our music.\n\nGrandpa gives me a big smile, and I smile back. It feels great to enjoy our hobby together.\n\n【Reading 2】Emma's adventure\n\nOliver is awake at midnight. Suddenly, a door appears in the wall. Oliver's heart almost stops. He walks over and taps on the door.\n\nEmma shakes her head and stops writing. She is new at this school. There are no old classmates here. She feels a bit lonely. Emma likes writing magic stories. She wants to make friends and share the joy of writing.\n\nShe looks around the library. An idea hits her.\n\n\"Hello! This is my notebook. Do you like the story? Please write more!\"\n\nEmma puts the notebook on a shelf and leaves.\n\nA week later, Emma's notebook is still on the shelf in the library. Nervously, she opens it. Her eyes open wide. There are pages of new writing by different people! And there is a note on the last page.\n\n\"How about starting a writing group? Let's meet here on Wednesday after lunch.\"\n\n\"It's the best ending to my story,\" thinks Emma.",
+      "words": [
+        {
+          "word": "rock music",
+          "phonetic": "",
+          "definition": "摇滚乐",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Rock music is coming out of my computer.",
+          "isTextbook": true
+        },
+        {
+          "word": "electric",
+          "phonetic": "/ɪˈlektrɪk/",
+          "definition": "adj. 用电的；电动的",
+          "enDef": "Pertaining to electricity; consisting of, containing, derived from, or produced by, electricity; as, electric power or virtue; an electric jar; electric effects; an electric spark....",
+          "collocations": [
+            "a very electric person/thing",
+            "electric condition"
+          ],
+          "contextSentence": "As a rock music lover, I play the electric guitar in the school band.",
+          "isTextbook": true
+        },
+        {
+          "word": "guitar",
+          "phonetic": "/ɡɪˈtɑː/",
+          "definition": "n. 吉他",
+          "enDef": "A stringed instrument of music resembling the lute or the violin, but larger, and having six strings, three of silk covered with silver wire, and three of catgut, -- played upon wi...",
+          "collocations": [
+            "the guitar of sth.",
+            "major guitar"
+          ],
+          "contextSentence": "As a rock music lover, I play the electric guitar in the school band.",
+          "isTextbook": true
+        },
+        {
+          "word": "band",
+          "phonetic": "/bænd/",
+          "definition": "n. 乐队，乐团",
+          "enDef": "A fillet, strap, or any narrow ligament with which a thing is encircled, or fastened, or by which a number of things are tied, bound together, or confined; a fetter. Every one's ba...",
+          "collocations": [
+            "the band of sth.",
+            "major band"
+          ],
+          "contextSentence": "As a rock music lover, I play the electric guitar in the school band.",
+          "isTextbook": true
+        },
+        {
+          "word": "sound",
+          "phonetic": "/saʊnd/",
+          "definition": "n. 声音",
+          "enDef": "The air bladder of a fish; as, cod sounds are an esteemed article of food.",
+          "collocations": [
+            "sound sth.",
+            "sound with care"
+          ],
+          "contextSentence": "Right at this moment, the sound of Grandpa's erhu cuts in.",
+          "isTextbook": true
+        },
+        {
+          "word": "different",
+          "phonetic": "/ˈdɪfərənt/",
+          "definition": "adj. 不同的，不一样的",
+          "enDef": "Distinct; separate; not the same; other. \"Five different churches.\" Addison. 2. Of various or contrary nature, form, or quality; partially or totally unlike; dissimilar; as, differ...",
+          "collocations": [
+            "a very different person/thing",
+            "different condition"
+          ],
+          "contextSentence": "But it's a different kind of music.",
+          "isTextbook": true
+        },
+        {
+          "word": "suddenly",
+          "phonetic": "/ˈsʌdnli/",
+          "definition": "adv. 突然，突如其来地",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "An idea suddenly hits me: \"Why don't we put our music together?",
+          "isTextbook": true
+        },
+        {
+          "word": "hit",
+          "phonetic": "/hɪt/",
+          "definition": "v. 使（某人）突然意识到",
+          "enDef": "It. [Obs.] Chaucer.",
+          "collocations": [
+            "hit sth.",
+            "hit with care"
+          ],
+          "contextSentence": "An idea suddenly hits me: \"Why don't we put our music together?",
+          "isTextbook": true
+        },
+        {
+          "word": "rush",
+          "phonetic": "/rʌʃ/",
+          "definition": "v. 冲，奔",
+          "enDef": "(Bot.)  A name given to many aquatic or marsh-growing endogenous plants with soft, slender stems, as the species of Juncus and Scirpus. Note: Some species are used in bottoming cha...",
+          "collocations": [
+            "rush sth.",
+            "rush with care"
+          ],
+          "contextSentence": "\"Grandpa!\" I rush into his room...",
+          "isTextbook": true
+        },
+        {
+          "word": "festival",
+          "phonetic": "/ˈfestəvəl/",
+          "definition": "n.（电影、戏剧、音乐等的）节，节庆，汇演",
+          "enDef": "Pertaining to a fest; festive; festal; appropriate to a festival; joyous; mirthful. I cannot woo in festival terms. Shak.",
+          "collocations": [
+            "the festival of sth.",
+            "major festival"
+          ],
+          "contextSentence": "There is an art festival every autumn in my school.",
+          "isTextbook": true
+        },
+        {
+          "word": "decide",
+          "phonetic": "/dɪˈsaɪd/",
+          "definition": "v. 决定",
+          "enDef": "To cut off; to separate. [Obs.] Our seat denies us traffic here; The sea, too near, decides us from the rest. Fuller. 2. To bring to a termination, as a question, controversy, stru...",
+          "collocations": [
+            "the decide of sth.",
+            "major decide"
+          ],
+          "contextSentence": "I decide to take part in it with Grandpa this year.",
+          "isTextbook": true
+        },
+        {
+          "word": "practice",
+          "phonetic": "/ˈpræktɪs/",
+          "definition": "n. 练习",
+          "enDef": "Frequently repeated or customary action; habitual performance; a succession of acts of a similar kind; usage; habit; custom; as, the practice of rising early; the practice of makin...",
+          "collocations": [
+            "the practice of sth.",
+            "major practice"
+          ],
+          "contextSentence": "After a week's practice, we are on the stage.",
+          "isTextbook": true
+        },
+        {
+          "word": "stage",
+          "phonetic": "/steɪdʒ/",
+          "definition": "n. 舞台",
+          "enDef": "A floor or story of a house. [Obs.] Wyclif. 2. An elevated platform on which an orator may speak, a play be performed, an exhibition be presented, or the like. 3. A floor elevated ...",
+          "collocations": [
+            "the stage of sth.",
+            "major stage"
+          ],
+          "contextSentence": "After a week's practice, we are on the stage.",
+          "isTextbook": true
+        },
+        {
+          "word": "nod",
+          "phonetic": "/nɒd/",
+          "definition": "v. 点头",
+          "enDef": "To bend or incline the upper part, with a quick motion; as, nodding plumes. 2. To incline the head with a quick motion; to make a slight bow; to make a motion of assent, of salutat...",
+          "collocations": [
+            "nod sth.",
+            "nod with care"
+          ],
+          "contextSentence": "I nod to Grandpa and we fire up our instruments.",
+          "isTextbook": true
+        },
+        {
+          "word": "instrument",
+          "phonetic": "/ˈɪnstrəmənt/",
+          "definition": "n. 乐器",
+          "enDef": "That by means of which any work is performed, or result is effected; a tool; a utensil; an implement; as, the instruments of a mechanic; astronomical instruments. All the lofty ins...",
+          "collocations": [
+            "the instrument of sth.",
+            "major instrument"
+          ],
+          "contextSentence": "I nod to Grandpa and we fire up our instruments.",
+          "isTextbook": true
+        },
+        {
+          "word": "everybody",
+          "phonetic": "/ˈevribɒdi/",
+          "definition": "pron. 每个人，人人",
+          "enDef": "Every person.",
+          "collocations": [
+            "the everybody of sth.",
+            "major everybody"
+          ],
+          "contextSentence": "Everybody moves with our music.",
+          "isTextbook": true
+        },
+        {
+          "word": "smile",
+          "phonetic": "/smaɪl/",
+          "definition": "\u0007 n. 笑容 v. 微笑",
+          "enDef": "To express amusement, pleasure, moderate joy, or love and kindness, by the features of the face; to laugh silently. He doth nothing but frown . . . He hears merry tales and smiles ...",
+          "collocations": [
+            "the smile of sth.",
+            "major smile"
+          ],
+          "contextSentence": "Grandpa gives me a big smile, and I smile back.",
+          "isTextbook": true
+        },
+        {
+          "word": "enjoy",
+          "phonetic": "/ɪnˈdʒɔɪ/",
+          "definition": "v. 喜欢；享受 …… 的 乐趣",
+          "enDef": "To take pleasure or satisfaction in the possession or experience of; to feel or perceive with pleasure; to be delighted with; as, to enjoy the dainties of a feast; to enjoy convers...",
+          "collocations": [
+            "the enjoy of sth.",
+            "major enjoy"
+          ],
+          "contextSentence": "It feels great to enjoy our hobby together.",
+          "isTextbook": true
+        },
+        {
+          "word": "skate",
+          "phonetic": "/skeɪt/",
+          "definition": "v. 滑冰，溜冰",
+          "enDef": "A metallic runner with a frame shaped to fit the sole of a shoe, -- made to be fastened under the foot, and used for moving rapidly on ice. Batavia rushes forth; and as they sweep,...",
+          "collocations": [
+            "skate sth.",
+            "skate with care"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "club",
+          "phonetic": "/klʌb/",
+          "definition": "n. 俱乐部",
+          "enDef": "A heavy staff of wood, usually tapering, and wielded the hand; a weapon; a cudgel. But make you ready your stiff bats and clubs; Rome and her rats are at the point of battle. Shak....",
+          "collocations": [
+            "the club of sth.",
+            "major club"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "volleyball",
+          "phonetic": "/ˈvɒlibɔːl/",
+          "definition": "n. 排球（运动）",
+          "enDef": "",
+          "collocations": [
+            "the volleyball of sth.",
+            "major volleyball"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "traditional",
+          "phonetic": "/trəˈdɪʃənəl/",
+          "definition": "adj. 传统的；习俗的；惯例的",
+          "enDef": "Of or pertaining to tradition; derived from tradition; communicated from ancestors to descendants by word only; transmitted from age to age without writing; as, traditional opinion...",
+          "collocations": [
+            "a very traditional person/thing",
+            "traditional condition"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "paper-cutting",
+          "phonetic": "",
+          "definition": "剪纸",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "hold",
+          "phonetic": "/həʊld/",
+          "definition": "v. 握住，抓住；抱住",
+          "enDef": "The whole interior portion of a vessel below the lower deck, in which the cargo is stowed.",
+          "collocations": [
+            "the hold of sth.",
+            "major hold"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "ground",
+          "phonetic": "/ɡraʊnd/",
+          "definition": "n. 地，地面",
+          "enDef": "The surface of the earth; the outer crust of the globe, or some indefinite portion of it. There was not a man to till the ground. Gen. ii. 5. The fire ran along upon the ground. Ex...",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "weak",
+          "phonetic": "/wiːk/",
+          "definition": "adj. 虚弱的，不强壮的",
+          "enDef": "Wanting physical strength. Specifically: -- (a) Deficient in strength of body; feeble; infirm; sickly; debilitated; enfeebled; exhausted. A poor, infirm, weak, and despised old man...",
+          "collocations": [
+            "a very weak person/thing",
+            "weak condition"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "high",
+          "phonetic": "/haɪ/",
+          "definition": "adj. 高的",
+          "enDef": "To hie. [Obs.] Men must high them apace, and make haste. Holland.",
+          "collocations": [
+            "a very high person/thing",
+            "high condition"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "nature",
+          "phonetic": "/ˈneɪtʃə/",
+          "definition": "n. 大自然，自然界",
+          "enDef": "The existing system of things; the world of matter, or of matter and mind; the creation; the universe. But looks through nature up to nature's God. Pope. Nature has caprices which ...",
+          "collocations": [
+            "the nature of sth.",
+            "major nature"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "adventure",
+          "phonetic": "/ədˈventʃə/",
+          "definition": "n. 历险；奇遇",
+          "enDef": "That which happens without design; chance; hazard; hap; hence, chance of danger or loss. Nay, a far less good to man it will be found, if she must, at all adventures, be fastened u...",
+          "collocations": [
+            "the adventure of sth.",
+            "major adventure"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 2 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "awake",
+          "phonetic": "/əˈweɪk/",
+          "definition": "adj. 醒着的",
+          "enDef": "To rouse from sleep.; to wake; to awaken. Where morning's earliest ray . . . awake her. Tennyson. And his disciples came to him, and awoke him, saying, Lord, save us; we perish. Ma...",
+          "collocations": [
+            "a very awake person/thing",
+            "awake condition"
+          ],
+          "contextSentence": "Oliver is awake at midnight.",
+          "isTextbook": true
+        },
+        {
+          "word": "midnight",
+          "phonetic": "/ˈmɪdnaɪt/",
+          "definition": "n. 午夜",
+          "enDef": "The middle of the night; twelve o'clock at night. The iron tongue of midnight hath told twelve. Shak.",
+          "collocations": [
+            "the midnight of sth.",
+            "major midnight"
+          ],
+          "contextSentence": "Oliver is awake at midnight.",
+          "isTextbook": true
+        },
+        {
+          "word": "appear",
+          "phonetic": "/əˈpɪə/",
+          "definition": "v.（尤指突然）出现，呈现",
+          "enDef": "To come or be in sight; to be in view; to become visible. And God . . . said, Let . . . the dry land appear. Gen. i. 9. 2. To come before the public; as, a great writer appeared at...",
+          "collocations": [
+            "the appear of sth.",
+            "major appear"
+          ],
+          "contextSentence": "Suddenly, a door appears in the wall.",
+          "isTextbook": true
+        },
+        {
+          "word": "heart",
+          "phonetic": "/hɑːt/",
+          "definition": "n. 心（脏）",
+          "enDef": "(Anat.)  A hollow, muscular organ, which, by contracting rhythmically, keeps up the circulation of the blood. Why does my blood thus muster to my heart! Shak. Note: In adult mammal...",
+          "collocations": [
+            "the heart of sth.",
+            "major heart"
+          ],
+          "contextSentence": "Oliver's heart almost stops.",
+          "isTextbook": true
+        },
+        {
+          "word": "almost",
+          "phonetic": "/ˈɔːlməʊst/",
+          "definition": "adv. 几乎，差不多",
+          "enDef": "Nearly; well nigh; all but; for the greatest part. Almost thou persuadest me to be a Christian. Acts xxvi. 28. Almost never, scarcely ever. -- Almost nothing, scarcely anything.",
+          "collocations": [
+            "the almost of sth.",
+            "major almost"
+          ],
+          "contextSentence": "Oliver's heart almost stops.",
+          "isTextbook": true
+        },
+        {
+          "word": "tap",
+          "phonetic": "/tæp/",
+          "definition": "v.（用手指）轻拍，轻叩，轻敲",
+          "enDef": "To strike with a slight or gentle blow; to touch gently; to rap lightly; to pat; as, to tap one with the hand or a cane. 2. To put a new sole or heel on; as, to tap shoes.",
+          "collocations": [
+            "the tap of sth.",
+            "major tap"
+          ],
+          "contextSentence": "He walks over and taps on the door.",
+          "isTextbook": true
+        },
+        {
+          "word": "shake",
+          "phonetic": "/ʃeɪk/",
+          "definition": "v. 摇动",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Emma shakes her head and stops writing.",
+          "isTextbook": true
+        },
+        {
+          "word": "classmate",
+          "phonetic": "/ˈklɑːsmeɪt/",
+          "definition": "n. 同班同学",
+          "enDef": "One who is in the same class with another, as at school or college.",
+          "collocations": [
+            "the classmate of sth.",
+            "major classmate"
+          ],
+          "contextSentence": "There are no old classmates here.",
+          "isTextbook": true
+        },
+        {
+          "word": "lonely",
+          "phonetic": "/ˈləʊnli/",
+          "definition": "adj. 孤单的，寂寞的",
+          "enDef": "Sequestered from company or neighbors; solitary; retired; as, a lonely situation; a lonely cell. 2. Alone, or in want of company; forsaken. To the misled and lonely traveler. Milto...",
+          "collocations": [
+            "a very lonely person/thing",
+            "lonely condition"
+          ],
+          "contextSentence": "She feels a bit lonely.",
+          "isTextbook": true
+        },
+        {
+          "word": "magic",
+          "phonetic": "/ˈmædʒɪk/",
+          "definition": "adj. 有魔力的，神奇的",
+          "enDef": "A comprehensive name for all of the pretended arts which claim to produce effects by the assistance of supernatural beings, or departed spirits, or by a mastery of secret forces in...",
+          "collocations": [
+            "a very magic person/thing",
+            "magic condition"
+          ],
+          "contextSentence": "Emma likes writing magic stories.",
+          "isTextbook": true
+        },
+        {
+          "word": "joy",
+          "phonetic": "/dʒɔɪ/",
+          "definition": "n. 欢欣，愉快，喜悦",
+          "enDef": "The passion or emotion excited by the acquisition or expectation of good; pleasurable feelings or emotions caused by success, good fortune, and the like, or by a rational prospect ...",
+          "collocations": [
+            "the joy of sth.",
+            "major joy"
+          ],
+          "contextSentence": "She wants to make friends and share the joy of writing.",
+          "isTextbook": true
+        },
+        {
+          "word": "notebook",
+          "phonetic": "/ˈnəʊtbʊk/",
+          "definition": "n. 笔记本",
+          "enDef": "A book in which notes or memorandums are written. 2. A book in which notes of hand are registered.",
+          "collocations": [
+            "the notebook of sth.",
+            "major notebook"
+          ],
+          "contextSentence": "This is my notebook.",
+          "isTextbook": true
+        },
+        {
+          "word": "shelf",
+          "phonetic": "/ʃelf/",
+          "definition": "n. 搁板，架子",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Emma puts the notebook on a shelf and leaves.",
+          "isTextbook": true
+        },
+        {
+          "word": "leave",
+          "phonetic": "/liːv/",
+          "definition": "v. 离开",
+          "enDef": "To send out leaves; to leaf; -- often with out. G. Fletcher.",
+          "collocations": [
+            "leave sth.",
+            "leave with care"
+          ],
+          "contextSentence": "Emma puts the notebook on a shelf and leaves.",
+          "isTextbook": true
+        },
+        {
+          "word": "page",
+          "phonetic": "/peɪdʒ/",
+          "definition": "n.（书、报纸、文件等的）页，面",
+          "enDef": "A serving boy; formerly, a youth attending a person of high degree, especially at courts, as a position of honor and education; now commonly, in England, a youth employed for doin ...",
+          "collocations": [
+            "the page of sth.",
+            "major page"
+          ],
+          "contextSentence": "And there is a note on the last page.",
+          "isTextbook": true
+        },
+        {
+          "word": "ending",
+          "phonetic": "/ˈendɪŋ/",
+          "definition": "n.（故事、电影、活动等的）结局，结尾",
+          "enDef": "Termination; concluding part; result; conclusion; destruction; death. 2. (Gram.)  The final syllable or letter of a word; the part joined to the stem. See 3d Case, 5. Ending day, d...",
+          "collocations": [
+            "the ending of sth.",
+            "major ending"
+          ],
+          "contextSentence": "\"It's the best ending to my story,\" thinks Emma.",
+          "isTextbook": true
+        }
+      ]
+    },
+    {
+      "unitKey": "Unit 3",
+      "title": "七上 Unit 3 · Family ties",
+      "content": "【Reading 1】Silent love\n\nAlong a mountain road, a handsome young man walks fast. An older man with a strict face follows him. This is from my favourite film, Postmen in the Mountains. It's a touching story about the love between father and son.\n\nFor years, the father served as the postman for this area. He was often absent from home and the son seldom saw him. But now the son is taking over his father's position. The father goes with him on his first day of work. Along the way, they start to see into each other's hearts.\n\nFor the first time, the son carries his father across a cold river. It brings back the father's memory of carrying the son on his back. Tears quietly run down his face.\n\nThis film shows a traditional Chinese father. He is happy about his son's growth. But he just hides his care in his heart. He doesn't give hugs or kisses to his son. His love may be silent. But like a mountain, it is always there.\n\n【Reading 2】Racing together\n\nJohn and Robert Taylor are brothers. They are always close to each other. But Robert has a serious disease and cannot move at all. He has to stay at home every day and he often feels lonely. He wants to join the other kids. He wants to go out and play.\n\nJohn sees Robert's sad face and wants to help. One day, he finds a way. He puts Robert in a trailer and pulls it along with his bike. For the first time, Robert feels like the other kids. A big, bright smile appears on his face.\n\nNow, the brothers often take part in bike races together. It is hard for John to pull Robert's trailer. But John refuses to race without his brother. They don't often win. But for the brothers, some things are more important than winning. They enjoy the time together. \"We are family,\" John says.\n\nFor the Taylor brothers, the result doesn't really matter. The love between them powers their bike. And love always wins.",
+      "words": [
+        {
+          "word": "silent",
+          "phonetic": "/ˈsaɪlənt/",
+          "definition": "adj. 不作声的",
+          "enDef": "Free from sound or noise; absolutely still; perfectly quiet. How silent is this town! Shak. 2. Not speaking; indisposed to talk; speechless; mute; taciturn; not loquacious; not tal...",
+          "collocations": [
+            "a very silent person/thing",
+            "silent condition"
+          ],
+          "contextSentence": "His love may be silent.",
+          "isTextbook": true
+        },
+        {
+          "word": "along",
+          "phonetic": "/əˈlɒŋ/",
+          "definition": "prep. 顺着，沿着",
+          "enDef": "By the length; in a line with the length; lengthwise. Some laid along . . . on spokes of wheels are hung. Dryden. 2. In a line, or with a progressive motion; onward; forward. We wi...",
+          "collocations": [
+            "the along of sth.",
+            "major along"
+          ],
+          "contextSentence": "Along a mountain road, a handsome young man walks fast.",
+          "isTextbook": true
+        },
+        {
+          "word": "mountain",
+          "phonetic": "/ˈmaʊntɪn/",
+          "definition": "n. 高山，山岳",
+          "enDef": "A large mass of earth and rock, rising above the common level of the earth or adjacent land; earth and rock forming an isolated peak or a ridge; an eminence higher than a hill; a m...",
+          "collocations": [
+            "the mountain of sth.",
+            "major mountain"
+          ],
+          "contextSentence": "Along a mountain road, a handsome young man walks fast.",
+          "isTextbook": true
+        },
+        {
+          "word": "road",
+          "phonetic": "/rəʊd/",
+          "definition": "n. 路，道路，公路",
+          "enDef": "A journey, or stage of a journey. [Obs.] With easy roads he came to Leicester. Shak. 2. An inroad; an invasion; a raid. [Obs.] Spenser. 3. A place where one may ride; an open way o...",
+          "collocations": [
+            "the road of sth.",
+            "major road"
+          ],
+          "contextSentence": "Along a mountain road, a handsome young man walks fast.",
+          "isTextbook": true
+        },
+        {
+          "word": "handsome",
+          "phonetic": "/ˈhænsəm/",
+          "definition": "adj.（男子）英俊的，漂亮的",
+          "enDef": "Dexterous; skillful; handy; ready; convenient; -- applied to things as persons. [Obs.] That they [engines of war] be both easy to be carried and handsome to be moved and turned abo...",
+          "collocations": [
+            "a very handsome person/thing",
+            "handsome condition"
+          ],
+          "contextSentence": "Along a mountain road, a handsome young man walks fast.",
+          "isTextbook": true
+        },
+        {
+          "word": "strict",
+          "phonetic": "/strɪkt/",
+          "definition": "adj. 严格的，严厉的",
+          "enDef": "Strained; drawn close; tight; as, a strict embrace; a strict ligature. Dryden. 2. Tense; not relaxed; as, a strict fiber. 3. Exact; accurate; precise; rigorously nice; as, to keep ...",
+          "collocations": [
+            "a very strict person/thing",
+            "strict condition"
+          ],
+          "contextSentence": "An older man with a strict face follows him.",
+          "isTextbook": true
+        },
+        {
+          "word": "follow",
+          "phonetic": "/ˈfɒləʊ/",
+          "definition": "v. 跟着，跟随",
+          "enDef": "To go or come after; to move behind in the same path or direction; hence, to go with (a leader, guide, etc.); to accompany; to attend. It waves me forth again; I'll follow it. Shak...",
+          "collocations": [
+            "the follow of sth.",
+            "major follow"
+          ],
+          "contextSentence": "An older man with a strict face follows him.",
+          "isTextbook": true
+        },
+        {
+          "word": "postman",
+          "phonetic": "/ˈpəʊstmən/",
+          "definition": "n. 邮递员，邮差",
+          "enDef": "A post or courier; a letter carrier. 2. (Eng. Law)  One of the two most experienced barristers in the Court of Exchequer, who have precedence in motions; -- so called from the plac...",
+          "collocations": [
+            "the postman of sth.",
+            "major postman"
+          ],
+          "contextSentence": "For years, the father served as the postman for this area.",
+          "isTextbook": true
+        },
+        {
+          "word": "touching",
+          "phonetic": "/ˈtʌtʃɪŋ/",
+          "definition": "adj. 感人的，动人的",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "It's a touching story about the love between father and son.",
+          "isTextbook": true
+        },
+        {
+          "word": "son",
+          "phonetic": "/sʌn/",
+          "definition": "n. 儿子",
+          "enDef": "A male child; the male issue, or offspring, of a parent, father or mother. Sarah conceived, and bare Abraham a son. Gen. xxi. 2. 2. A male descendant, however distant; hence, in th...",
+          "collocations": [
+            "the son of sth.",
+            "major son"
+          ],
+          "contextSentence": "It's a touching story about the love between father and son.",
+          "isTextbook": true
+        },
+        {
+          "word": "serve",
+          "phonetic": "/sɜːv/",
+          "definition": "v. 为 …… 工作；供职",
+          "enDef": "To work for; to labor in behalf of; to exert one's self continuously or statedly for the benefit of; to do service for; to be in the employment of, as an inferior, domestic, serf, ...",
+          "collocations": [
+            "serve sth.",
+            "serve with care"
+          ],
+          "contextSentence": "For years, the father served as the postman for this area.",
+          "isTextbook": true
+        },
+        {
+          "word": "area",
+          "phonetic": "/ˈeəriə/",
+          "definition": "n.（国家，市镇等的）地区，区域",
+          "enDef": "Any plane surface, as of the floor of a room or church, or of the ground within an inclosure; an open space in a building. The Alban lake . . . looks like the area of some vast amp...",
+          "collocations": [
+            "the area of sth.",
+            "major area"
+          ],
+          "contextSentence": "For years, the father served as the postman for this area.",
+          "isTextbook": true
+        },
+        {
+          "word": "absent",
+          "phonetic": "/ˈæbsənt/",
+          "definition": "adj. 不在的，缺席的",
+          "enDef": "Being away from a place; withdrawn from a place; not present. \"Expecting absent friends.\" Shak. 2. Not existing; lacking; as, the part was rudimental or absent. 3. Inattentive to w...",
+          "collocations": [
+            "a very absent person/thing",
+            "absent condition"
+          ],
+          "contextSentence": "He was often absent from home and the son seldom saw him.",
+          "isTextbook": true
+        },
+        {
+          "word": "seldom",
+          "phonetic": "/ˈseldəm/",
+          "definition": "adv. 很少，罕见，不常",
+          "enDef": "Rarely; not often; not frequently. Wisdom and youth are seldom joined in one. Hooker.",
+          "collocations": [
+            "the seldom of sth.",
+            "major seldom"
+          ],
+          "contextSentence": "He was often absent from home and the son seldom saw him.",
+          "isTextbook": true
+        },
+        {
+          "word": "position",
+          "phonetic": "/pəˈzɪʃən/",
+          "definition": "n. 职位，职务",
+          "enDef": "The state of being posited, or placed; the manner in which anything is placed; attitude; condition; as, a firm, an inclined, or an upright position. We have different prospects of ...",
+          "collocations": [
+            "the position of sth.",
+            "major position"
+          ],
+          "contextSentence": "But now the son is taking over his father's position.",
+          "isTextbook": true
+        },
+        {
+          "word": "carry",
+          "phonetic": "/ˈkæri/",
+          "definition": "v. 把（某物或某人）带至（新的地点或位置）",
+          "enDef": "To convey or transport in any manner from one place to another; to bear; -- often with away or off. When he dieth he small carry nothing away. Ps. xiix. 17. Devout men carried Step...",
+          "collocations": [
+            "the carry of sth.",
+            "major carry"
+          ],
+          "contextSentence": "It brings back the father's memory of carrying the son on his back.",
+          "isTextbook": true
+        },
+        {
+          "word": "across",
+          "phonetic": "/əˈkrɒs/",
+          "definition": "prep. 从一边到另一边；穿过",
+          "enDef": "From side to side; athwart; crosswise, or in a direction opposed to the length; quite over; as, a bridge laid across a river. Dryden. To come across, to come upon or meet incidenta...",
+          "collocations": [
+            "the across of sth.",
+            "major across"
+          ],
+          "contextSentence": "For the first time, the son carries his father across a cold river.",
+          "isTextbook": true
+        },
+        {
+          "word": "memory",
+          "phonetic": "/ˈmeməri/",
+          "definition": "n. 记忆，回忆",
+          "enDef": "The faculty of the mind by which it retains the knowledge of previous thoughts, impressions, or events. Memory is the purveyor of reason. Rambler. 2. The reach and positiveness wit...",
+          "collocations": [
+            "the memory of sth.",
+            "major memory"
+          ],
+          "contextSentence": "It brings back the father's memory of carrying the son on his back.",
+          "isTextbook": true
+        },
+        {
+          "word": "tear",
+          "phonetic": "/tɪə/",
+          "definition": "n. 眼泪，泪水",
+          "enDef": "(Physiol.)  A drop of the limpid, saline fluid secreted, normally in small amount, by the lachrymal gland, and diffused between the eye and the eyelids to moisten the parts and fac...",
+          "collocations": [
+            "the tear of sth.",
+            "major tear"
+          ],
+          "contextSentence": "Tears quietly run down his face.",
+          "isTextbook": true
+        },
+        {
+          "word": "growth",
+          "phonetic": "/ɡrəʊθ/",
+          "definition": "n.（性格、智力或 情感的）发展，成长",
+          "enDef": "The process of growing; the gradual increase of an animal or a vegetable body; the development from a seed, germ, or root, to full size or maturity; increase in size, number, frequ...",
+          "collocations": [
+            "the growth of sth.",
+            "major growth"
+          ],
+          "contextSentence": "He is happy about his son's growth.",
+          "isTextbook": true
+        },
+        {
+          "word": "hide",
+          "phonetic": "/haɪd/",
+          "definition": "v. 把 …… 藏起来，隐藏",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "But he just hides his care in his heart.",
+          "isTextbook": true
+        },
+        {
+          "word": "care",
+          "phonetic": "/keə/",
+          "definition": "n. 关心",
+          "enDef": "A burdensome sense of responsibility; trouble caused by onerous duties; anxiety; concern; solicitude. Care keeps his wath in every old man's eye, And where care lodges, sleep will ...",
+          "collocations": [
+            "the care of sth.",
+            "major care"
+          ],
+          "contextSentence": "But he just hides his care in his heart.",
+          "isTextbook": true
+        },
+        {
+          "word": "hug",
+          "phonetic": "/hʌɡ/",
+          "definition": "n. 拥抱",
+          "enDef": "To cower; to crouch; to curl up. [Obs.] Palsgrave. 2. To crowd together; to cuddle. [Obs.] Shak.",
+          "collocations": [
+            "the hug of sth.",
+            "major hug"
+          ],
+          "contextSentence": "He doesn't give hugs or kisses to his son.",
+          "isTextbook": true
+        },
+        {
+          "word": "kiss",
+          "phonetic": "/kɪs/",
+          "definition": "n. 吻",
+          "enDef": "To salute with the lips, as a mark of affection, reverence, submission, forgiveness, etc. He . . . kissed her lips with such a clamorous smack, That at the parting all the church e...",
+          "collocations": [
+            "the kiss of sth.",
+            "major kiss"
+          ],
+          "contextSentence": "He doesn't give hugs or kisses to his son.",
+          "isTextbook": true
+        },
+        {
+          "word": "marry",
+          "phonetic": "/ˈmæri/",
+          "definition": "v. 结婚；娶；嫁",
+          "enDef": "To unite in wedlock or matrimony; to perform the ceremony of joining, as a man and a woman, for life; to constitute (a man and a woman) husband and wife according to the laws or cu...",
+          "collocations": [
+            "marry sth.",
+            "marry with care"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 3 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "queen",
+          "phonetic": "/kwiːn/",
+          "definition": "n. 女王",
+          "enDef": "The wife of a king. 2. A woman who is the sovereign of a kingdom; a female monarch; as, Elizabeth, queen of England; Mary, queen of Scots. In faith, and by the heaven's quene. Chau...",
+          "collocations": [
+            "the queen of sth.",
+            "major queen"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 3 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "pick up",
+          "phonetic": "",
+          "definition": "搭载，接载",
+          "enDef": "to lift by hands; to collect someone in a vehicle; to learn informally.",
+          "collocations": [
+            "pick up the phone (接电话)",
+            "pick up a new language (掌握一门新语言)",
+            "pick up kids from school (接孩子放学)"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 3 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "actress",
+          "phonetic": "/ˈæktrɪs/",
+          "definition": "n. 女演员",
+          "enDef": "A female actor or doer. [Obs.] Cockeram. 2. A female stageplayer; a woman who acts a part.",
+          "collocations": [
+            "the actress of sth.",
+            "major actress"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 3 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "change",
+          "phonetic": "/tʃeɪndʒ/",
+          "definition": "v. 换（衣服）",
+          "enDef": "To alter; to make different; to cause to pass from one state to another; as, to change the position, character, or appearance of a thing; to change the countenance. Therefore will ...",
+          "collocations": [
+            "the change of sth.",
+            "major change"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 3 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "race",
+          "phonetic": "/reɪs/",
+          "definition": "\u0007 v. 比赛 56 n. 比赛",
+          "enDef": "A game, match, etc., open only to losers in early stages of contests.",
+          "collocations": [
+            "the race of sth.",
+            "major race"
+          ],
+          "contextSentence": "But John refuses to race without his brother.",
+          "isTextbook": true
+        },
+        {
+          "word": "serious",
+          "phonetic": "/ˈsɪəriəs/",
+          "definition": "adj. 严重的",
+          "enDef": "Grave in manner or disposition; earnest; thoughtful; solemn; not light, gay, or volatile. He is always serious, yet there is about his manner a graceful ease. Macaulay. 2. Really i...",
+          "collocations": [
+            "a very serious person/thing",
+            "serious condition"
+          ],
+          "contextSentence": "But Robert has a serious disease and cannot move at all.",
+          "isTextbook": true
+        },
+        {
+          "word": "disease",
+          "phonetic": "/dɪˈziːz/",
+          "definition": "n. 疾病，病",
+          "enDef": "Lack of ease; uneasiness; trouble; vexation; disquiet. [Obs.] So all that night they passed in great disease. Spenser. To shield thee from diseases of the world. Shak. 2. An altera...",
+          "collocations": [
+            "the disease of sth.",
+            "major disease"
+          ],
+          "contextSentence": "But Robert has a serious disease and cannot move at all.",
+          "isTextbook": true
+        },
+        {
+          "word": "stay",
+          "phonetic": "/steɪ/",
+          "definition": "v. 停留，逗留，留下",
+          "enDef": "A large, strong rope, employed to support a mast, by being extended from the head of one mast down to some other, or to some part of the vessel. Those which lead forward are called...",
+          "collocations": [
+            "the stay of sth.",
+            "major stay"
+          ],
+          "contextSentence": "He has to stay at home every day and he often feels lonely.",
+          "isTextbook": true
+        },
+        {
+          "word": "trailer",
+          "phonetic": "/ˈtreɪlə/",
+          "definition": "n. 拖车，挂车",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "He puts Robert in a trailer and pulls it along with his bike.",
+          "isTextbook": true
+        },
+        {
+          "word": "pull",
+          "phonetic": "/pʊl/",
+          "definition": "v. 拉；扯；拖",
+          "enDef": "To draw, or attempt to draw, toward one; to draw forcibly. Ne'er pull your hat upon your brows. Shak. He put forth his hand . . . and pulled her in. Gen. viii. 9. 2. To draw apart;...",
+          "collocations": [],
+          "contextSentence": "It is hard for John to pull Robert's trailer.",
+          "isTextbook": true
+        },
+        {
+          "word": "bright",
+          "phonetic": "/braɪt/",
+          "definition": "adj. 欢快的；充满生气的",
+          "enDef": "See Brite, v. i.",
+          "collocations": [
+            "a very bright person/thing",
+            "bright condition"
+          ],
+          "contextSentence": "A big, bright smile appears on his face.",
+          "isTextbook": true
+        },
+        {
+          "word": "refuse",
+          "phonetic": "/rɪˈfjuːz/",
+          "definition": "v. 拒绝，回绝",
+          "enDef": "To deny, as a request, demand, invitation, or command; to decline to do or grant. That never yet refused your hest. Chaucer. 2. (Mil.)  To throw back, or cause to keep back (as the...",
+          "collocations": [
+            "refuse sth.",
+            "refuse with care"
+          ],
+          "contextSentence": "But John refuses to race without his brother.",
+          "isTextbook": true
+        },
+        {
+          "word": "result",
+          "phonetic": "/rɪˈzʌlt/",
+          "definition": "n. 结果，后果",
+          "enDef": "To leap back; to rebound. [Obs.] The huge round stone, resulting with a bound. Pope. 2. To come out, or have an issue; to terminate; to have consequences; -- followed by in; as, th...",
+          "collocations": [
+            "the result of sth.",
+            "major result"
+          ],
+          "contextSentence": "For the Taylor brothers, the result doesn't really matter.",
+          "isTextbook": true
+        },
+        {
+          "word": "matter",
+          "phonetic": "/ˈmætə/",
+          "definition": "v.（尤指对某人自己或 对发生之事）重要，要紧，有关系",
+          "enDef": "That of which anything is composed; constituent substance; material; the material or substantial part of anything; the constituent elements of conception; that into which a notion ...",
+          "collocations": [
+            "the matter of sth.",
+            "major matter"
+          ],
+          "contextSentence": "For the Taylor brothers, the result doesn't really matter.",
+          "isTextbook": true
+        },
+        {
+          "word": "power",
+          "phonetic": "/ˈpaʊə/",
+          "definition": "v. 给（车辆或机器）提供动力",
+          "enDef": "Same as Poor, the fish.",
+          "collocations": [
+            "the power of sth.",
+            "major power"
+          ],
+          "contextSentence": "The love between them powers their bike.",
+          "isTextbook": true
+        }
+      ]
+    },
+    {
+      "unitKey": "Unit 4",
+      "title": "七上 Unit 4 · Time to celebrate",
+      "content": "【Reading 1】An unusual Spring Festival\n\nIt is my first year of university in the UK. My English friend, Emilia, is a nice girl. Sometimes, she cooks British food for me. Today is the Spring Festival, so I want to treat her to a Chinese dinner.\n\nAt home, I often watch Grandma cook. I never realised cooking was so difficult. How I wish to have four hands now!\n\nIt is midnight in China – time for dumplings. My whole family come to help me on the phone. Step by step, they teach me. I even make some cucumber flowers.\n\nAfter Emilia hangs balloons and lanterns in the dining room, I put the last dish on the table. \"This is the lion's head!\"\n\n\"Are you joking? Isn't that against the law?\" Emilia is shocked.\n\nI laugh. \"It's a pork meatball. My family always have it at the Spring Festival. Its round shape stands for family reunions. Try it!\"\n\nEmilia cuts a piece of it with her knife and puts it into her mouth. \"I love it!\" she says. The smell of the dishes and the sound of our laughing fill the room.\n\nI feel like I am back home.\n\n【Reading 2】When duty shines\n\nFor Chinese people, festivals usually mean a break from work and happy family reunions. But for Leng Wenying, festivals only mean more work.\n\nAs a doctor in the emergency room, Leng misses many family meals with her loved ones. She is often much busier during festivals. Sometimes she has to work without any breaks for 20 hours. This makes her tired and thirsty. \"Festivals are a challenge because our patients are often in a bad situation. We need to stand by every minute,\" says Leng.\n\nLeng's duty means she has little time to be with her family at festivals. But she never regrets her decision to be an ER doctor. \"I make the most of every minute with my family. I'm very thankful for their support,\" she says.\n\nLeng is only one of millions of medical workers in China. They give up their family time to answer the call of duty. In the heart of every patient, their hard work shines brighter than fireworks.",
+      "words": [
+        {
+          "word": "unusual",
+          "phonetic": "/ʌnˈjuːʒuəl/",
+          "definition": "adj. 不平常的",
+          "enDef": "Not usual; uncommon; rare; as, an unusual season; a person of unusual grace or erudition. -- Un*u\"su*al*ly, adv. -- Un*u\"su*al*ness, n.",
+          "collocations": [
+            "a very unusual person/thing",
+            "unusual condition"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 4 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "university",
+          "phonetic": "/ˌjuːnəˈvɜːsəti/",
+          "definition": "n. 大学",
+          "enDef": "The universe; the whole. [Obs.] Dr. H. More. 2. An association, society, guild, or corporation, esp. one capable of having and acquiring property. [Obs.] The universities, or corpo...",
+          "collocations": [
+            "the university of sth.",
+            "major university"
+          ],
+          "contextSentence": "It is my first year of university in the UK.",
+          "isTextbook": true
+        },
+        {
+          "word": "treat",
+          "phonetic": "/triːt/",
+          "definition": "v. 请客，款待，招待",
+          "enDef": "To handle; to manage; to use; to bear one's self toward; as, to treat prisoners cruelly; to treat children kindly. 2. To discourse on; to handle in a particular manner, in writing ...",
+          "collocations": [
+            "treat sth.",
+            "treat with care"
+          ],
+          "contextSentence": "Today is the Spring Festival, so I want to treat her to a Chinese dinner.",
+          "isTextbook": true
+        },
+        {
+          "word": "realise",
+          "phonetic": "/ˈrɪəlaɪz/",
+          "definition": "v. 知道；明白；认识到",
+          "enDef": "",
+          "collocations": [
+            "realise sth.",
+            "realise with care"
+          ],
+          "contextSentence": "I never realised cooking was so difficult.",
+          "isTextbook": true
+        },
+        {
+          "word": "dumpling",
+          "phonetic": "/ˈdʌmplɪŋ/",
+          "definition": "n. 水饺",
+          "enDef": "A roundish mass of dough boiled in soup, or as a sort of pudding; often, a cover of paste inclosing an apple or other fruit, and boiled or baked; as, an apple dumpling.",
+          "collocations": [
+            "the dumpling of sth.",
+            "major dumpling"
+          ],
+          "contextSentence": "It is midnight in China – time for dumplings.",
+          "isTextbook": true
+        },
+        {
+          "word": "whole",
+          "phonetic": "/həʊl/",
+          "definition": "adj. 整个的，全部的",
+          "enDef": "Containing the total amount, number, etc.; comprising all the parts; free from deficiency; all; total; entire; as, the whole earth; the whole solar system; the whole army; the whol...",
+          "collocations": [
+            "a very whole person/thing",
+            "whole condition"
+          ],
+          "contextSentence": "My whole family come to help me on the phone.",
+          "isTextbook": true
+        },
+        {
+          "word": "cucumber",
+          "phonetic": "/ˈkjuːkʌmbə/",
+          "definition": "n. 黄瓜",
+          "enDef": "A creeping plant, and its fruit, of several species of the genus Cucumis, esp. Cucumis sativus, the unripe fruit of which is eaten either fresh or picked. Also, similar plants or f...",
+          "collocations": [],
+          "contextSentence": "I even make some cucumber flowers.",
+          "isTextbook": true
+        },
+        {
+          "word": "hang",
+          "phonetic": "/hæŋ/",
+          "definition": "v. 悬挂",
+          "enDef": "To suspend; to fasten to some elevated point without support from below; -- often used with up or out; as, to hang a coat on a hook; to hang up a sign; to hang out a banner. 2. To ...",
+          "collocations": [
+            "the hang of sth.",
+            "major hang"
+          ],
+          "contextSentence": "After Emilia hangs balloons and lanterns in the dining room, I put the last dish on the table.",
+          "isTextbook": true
+        },
+        {
+          "word": "balloon",
+          "phonetic": "/bəˈluːn/",
+          "definition": "n. 气球",
+          "enDef": "A bag made of silk or other light material, and filled with hydrogen gas or heated air, so as to rise and float in the atmosphere; especially, one with a car attached for aërial na...",
+          "collocations": [
+            "the balloon of sth.",
+            "major balloon"
+          ],
+          "contextSentence": "After Emilia hangs balloons and lanterns in the dining room, I put the last dish on the table.",
+          "isTextbook": true
+        },
+        {
+          "word": "lantern",
+          "phonetic": "/ˈlæntən/",
+          "definition": "n. 灯笼；提灯",
+          "enDef": "Something inclosing a light, and protecting it from wind, rain, etc. ; -- sometimes portable, as a closed vessel or case of horn, perforated tin, glass, oiled paper, or other mater...",
+          "collocations": [
+            "the lantern of sth.",
+            "major lantern"
+          ],
+          "contextSentence": "After Emilia hangs balloons and lanterns in the dining room, I put the last dish on the table.",
+          "isTextbook": true
+        },
+        {
+          "word": "dish",
+          "phonetic": "/dɪʃ/",
+          "definition": "n.（烹制好的）菜肴，一道菜",
+          "enDef": "A vessel, as a platter, a plate, a bowl, used for serving up food at the table. She brought forth butter in a lordly dish. Judg. v. 25. 2. The food served in a dish; hence, any par...",
+          "collocations": [
+            "the dish of sth.",
+            "major dish"
+          ],
+          "contextSentence": "After Emilia hangs balloons and lanterns in the dining room, I put the last dish on the table.",
+          "isTextbook": true
+        },
+        {
+          "word": "joke",
+          "phonetic": "/dʒəʊk/",
+          "definition": "v. 说笑话；开玩笑",
+          "enDef": "Something said for the sake of exciting a laugh; something witty or sportive (commonly indicating more of hilarity or humor than jest); a jest; a witticism; as, to crack good-natur...",
+          "collocations": [
+            "the joke of sth.",
+            "major joke"
+          ],
+          "contextSentence": "\"Are you joking?",
+          "isTextbook": true
+        },
+        {
+          "word": "against the law",
+          "phonetic": "",
+          "definition": "违法",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Isn't that against the law?\" Emilia is shocked.",
+          "isTextbook": true
+        },
+        {
+          "word": "shocked",
+          "phonetic": "/ʃɒkt/",
+          "definition": "adj. 吃惊的，震惊的",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Isn't that against the law?\" Emilia is shocked.",
+          "isTextbook": true
+        },
+        {
+          "word": "laugh",
+          "phonetic": "/lɑːf/",
+          "definition": "v. 发出笑声，（大）笑",
+          "enDef": "To show mirth, satisfaction, or derision, by peculiar movement of the muscles of the face, particularly of the mouth, causing a lighting up of the face and eyes, and usually accomp...",
+          "collocations": [
+            "the laugh of sth.",
+            "major laugh"
+          ],
+          "contextSentence": "I laugh.",
+          "isTextbook": true
+        },
+        {
+          "word": "pork",
+          "phonetic": "/pɔːk/",
+          "definition": "n. 猪肉",
+          "enDef": "The flesh of swine, fresh or salted, used for food.",
+          "collocations": [
+            "the pork of sth.",
+            "major pork"
+          ],
+          "contextSentence": "\"It's a pork meatball.",
+          "isTextbook": true
+        },
+        {
+          "word": "round",
+          "phonetic": "/raʊnd/",
+          "definition": "adj. 圆形的，环形的",
+          "enDef": "To whisper. [obs.] Shak. Holland. The Bishop of Glasgow rounding in his ear, \"Ye are not a wise man,\" . . . he rounded likewise to the bishop, and said, \"Wherefore brought ye me he...",
+          "collocations": [],
+          "contextSentence": "Its round shape stands for family reunions.",
+          "isTextbook": true
+        },
+        {
+          "word": "shape",
+          "phonetic": "/ʃeɪp/",
+          "definition": "n. 形，形状，外形",
+          "enDef": "To form or create; especially, to mold or make into a particular form; to give proper form or figure to. I was shapen in iniquity. Ps. li. 5. Grace shaped her limbs, and beauty dec...",
+          "collocations": [
+            "the shape of sth.",
+            "major shape"
+          ],
+          "contextSentence": "Its round shape stands for family reunions.",
+          "isTextbook": true
+        },
+        {
+          "word": "reunion",
+          "phonetic": "/riːˈjuːnjən/",
+          "definition": "n. 团圆，团聚",
+          "enDef": "A second union; union formed anew after separation, secession, or discord; as, a reunion of parts or particles of matter; a reunion of parties or sects. 2. An assembling of persons...",
+          "collocations": [],
+          "contextSentence": "Its round shape stands for family reunions.",
+          "isTextbook": true
+        },
+        {
+          "word": "piece",
+          "phonetic": "/piːs/",
+          "definition": "n. 块；片；段；截",
+          "enDef": "A fragment or part of anything separated from the whole, in any manner, as by cutting, splitting, breaking, or tearing; a part; a portion; as, a piece of sugar; to break in pieces....",
+          "collocations": [
+            "the piece of sth.",
+            "major piece"
+          ],
+          "contextSentence": "Emilia cuts a piece of it with her knife and puts it into her mouth.",
+          "isTextbook": true
+        },
+        {
+          "word": "knife",
+          "phonetic": "/naɪf/",
+          "definition": "n. 刀",
+          "enDef": "An instrument consisting of a thin blade, usually of steel and having a sharp edge for cutting, fastened to a handle, but of many different forms and names for different uses; as, ...",
+          "collocations": [],
+          "contextSentence": "Emilia cuts a piece of it with her knife and puts it into her mouth.",
+          "isTextbook": true
+        },
+        {
+          "word": "smell",
+          "phonetic": "/smel/",
+          "definition": "n. 气味",
+          "enDef": "To perceive by the olfactory nerves, or organs of smell; to have a sensation of, excited through the nasal organs when affected by the appropriate materials or qualities; to obtain...",
+          "collocations": [
+            "smell sth.",
+            "smell with care"
+          ],
+          "contextSentence": "The smell of the dishes and the sound of our laughing fill the room.",
+          "isTextbook": true
+        },
+        {
+          "word": "fill",
+          "phonetic": "/fɪl/",
+          "definition": "v. 弥漫，充满",
+          "enDef": "One of the thills or shafts of a carriage. Mortimer. Fill horse, a thill horse. Shak.",
+          "collocations": [
+            "the fill of sth.",
+            "major fill"
+          ],
+          "contextSentence": "The smell of the dishes and the sound of our laughing fill the room.",
+          "isTextbook": true
+        },
+        {
+          "word": "Christmas",
+          "phonetic": "/ˈkrɪsməs/",
+          "definition": "n. 圣诞节（期间）",
+          "enDef": "An annual church festival (December 25) and in some States a legal holiday, in memory of the birth of Christ, often celebrated by a particular church service, and also by special g...",
+          "collocations": [
+            "the christmas of sth.",
+            "major christmas"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 4 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "waste",
+          "phonetic": "/weɪst/",
+          "definition": "n. 废料，废弃物",
+          "enDef": "Desolate; devastated; stripped; bare; hence, dreary; dismal; gloomy; cheerless. The dismal situation waste and wild. Milton. His heart became appalled as he gazed forward into the ...",
+          "collocations": [
+            "the waste of sth.",
+            "major waste"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 4 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "throw away",
+          "phonetic": "",
+          "definition": "扔掉，丢弃",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Unit 4 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "pollution",
+          "phonetic": "/pəˈluːʃən/",
+          "definition": "n. 污染",
+          "enDef": "The act of polluting, or the state of being polluted (in any sense of the verb); defilement; uncleanness; impurity. 2. (Med.)  The emission of semen, or sperm, at other times than ...",
+          "collocations": [
+            "the pollution of sth.",
+            "major pollution"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 4 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "plastic",
+          "phonetic": "/ˈplæstɪk/",
+          "definition": "adj. 塑料制的",
+          "enDef": "Having the power to give form or fashion to a mass of matter; as, the plastic hand of the Creator. Prior. See plastic Nature working to his end. Pope. 2. Capable of being molded, f...",
+          "collocations": [
+            "a very plastic person/thing",
+            "plastic condition"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 4 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "celebrate",
+          "phonetic": "/ˈseləbreɪt/",
+          "definition": "v. 庆祝",
+          "enDef": "To extol or honor in a solemn manner; as, to celebrate the name of the Most High. 2. To honor by solemn rites, by ceremonies of joy and respect, or by refraining from ordinary busi...",
+          "collocations": [
+            "the celebrate of sth.",
+            "major celebrate"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 4 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "meal",
+          "phonetic": "/miːl/",
+          "definition": "n. 一餐；饭",
+          "enDef": "A part; a fragment; a portion. [Obs.]",
+          "collocations": [
+            "the meal of sth.",
+            "major meal"
+          ],
+          "contextSentence": "As a doctor in the emergency room, Leng misses many family meals with her loved ones.",
+          "isTextbook": true
+        },
+        {
+          "word": "duty",
+          "phonetic": "/ˈdjuːti/",
+          "definition": "n. 职责，义务",
+          "enDef": "That which is due; payment. [Obs. as signifying a material thing.] When thou receivest money for thy labor or ware, thou receivest thy duty. Tyndale. 2. That which a person is boun...",
+          "collocations": [
+            "the duty of sth.",
+            "major duty"
+          ],
+          "contextSentence": "Leng's duty means she has little time to be with her family at festivals.",
+          "isTextbook": true
+        },
+        {
+          "word": "shine",
+          "phonetic": "/ʃaɪn/",
+          "definition": "v. 发光，发亮",
+          "enDef": "To emit rays of light; to give light; to beam with steady radiance; to exhibit brightness or splendor; as, the sun shines by day; the moon shines by night. Hyperion's quickening fi...",
+          "collocations": [
+            "the shine of sth.",
+            "major shine"
+          ],
+          "contextSentence": "In the heart of every patient, their hard work shines brighter than fireworks.",
+          "isTextbook": true
+        },
+        {
+          "word": "usually",
+          "phonetic": "/ˈjuːʒuəli/",
+          "definition": "adv. 通常地；惯常地",
+          "enDef": "",
+          "collocations": [
+            "the usually of sth.",
+            "major usually"
+          ],
+          "contextSentence": "For Chinese people, festivals usually mean a break from work and happy family reunions.",
+          "isTextbook": true
+        },
+        {
+          "word": "break",
+          "phonetic": "/breɪk/",
+          "definition": "n. 中断，暂停",
+          "enDef": "To strain apart; to sever by fracture; to divide with violence; as, to break a rope or chain; to break a seal; to break an axle; to break rocks or coal; to break a lock. Shak. 2. T...",
+          "collocations": [
+            "break sth.",
+            "break with care"
+          ],
+          "contextSentence": "For Chinese people, festivals usually mean a break from work and happy family reunions.",
+          "isTextbook": true
+        },
+        {
+          "word": "emergency",
+          "phonetic": "/ɪˈmɜːdʒənsi/",
+          "definition": "n. 紧急情况，不测事件",
+          "enDef": "Sudden or unexpected appearance; an unforeseen occurrence; a sudden occasion. Most our rarities have been found out by casual emergency. Glanvill. 2. An unforeseen occurrence or co...",
+          "collocations": [
+            "the emergency of sth.",
+            "major emergency"
+          ],
+          "contextSentence": "As a doctor in the emergency room, Leng misses many family meals with her loved ones.",
+          "isTextbook": true
+        },
+        {
+          "word": "miss",
+          "phonetic": "/mɪs/",
+          "definition": "v. 错过",
+          "enDef": "A title of courtesy prefixed to the name of a girl or a woman who has not been married. See Mistress, 5. Note: There is diversity of usage in the application of this title to two o...",
+          "collocations": [
+            "miss sth.",
+            "miss with care"
+          ],
+          "contextSentence": "As a doctor in the emergency room, Leng misses many family meals with her loved ones.",
+          "isTextbook": true
+        },
+        {
+          "word": "thirsty",
+          "phonetic": "/ˈθɜːsti/",
+          "definition": "adj. 渴的，口渴的",
+          "enDef": "Feeling thirst; having a painful or distressing sensation from want of drink; hence, having an eager desire. Give me, I pray thee, a little water to drink, for I am thirsty. Judges...",
+          "collocations": [
+            "a very thirsty person/thing",
+            "thirsty condition"
+          ],
+          "contextSentence": "This makes her tired and thirsty.",
+          "isTextbook": true
+        },
+        {
+          "word": "challenge",
+          "phonetic": "/ˈtʃæləndʒ/",
+          "definition": "n. 挑战，具有挑战性的事物",
+          "enDef": "something that is difficult to do, requiring great effort and determination.",
+          "collocations": [
+            "the challenge of sth.",
+            "major challenge"
+          ],
+          "contextSentence": "\"Festivals are a challenge because our patients are often in a bad situation.",
+          "isTextbook": true
+        },
+        {
+          "word": "patient",
+          "phonetic": "/ˈpeɪʃənt/",
+          "definition": "n. 病人，患者",
+          "enDef": "Having the quality of enduring; physically able to suffer or bear. Patient of severest toil and hardship. Bp. Fell. 2. Undergoing pains, trails, or the like, without murmuring or f...",
+          "collocations": [
+            "the patient of sth.",
+            "major patient"
+          ],
+          "contextSentence": "In the heart of every patient, their hard work shines brighter than fireworks.",
+          "isTextbook": true
+        },
+        {
+          "word": "situation",
+          "phonetic": "/ˌsɪtʃuˈeɪʃən/",
+          "definition": "n. 形势，情况，状况，局面",
+          "enDef": "Manner in which an object is placed; location, esp. as related to something else; position; locality site; as, a house in a pleasant situation. 2. Position, as regards the conditio...",
+          "collocations": [
+            "the situation of sth.",
+            "major situation"
+          ],
+          "contextSentence": "\"Festivals are a challenge because our patients are often in a bad situation.",
+          "isTextbook": true
+        },
+        {
+          "word": "regret",
+          "phonetic": "/rɪˈɡret/",
+          "definition": "v. 后悔（做了某事）；对 …… 感到遗憾",
+          "enDef": "Pain of mind on account of something done or experienced in the past, with a wish that it had been different; a looking back with dissatisfaction or with longing; grief; sorrow; es...",
+          "collocations": [
+            "the regret of sth.",
+            "major regret"
+          ],
+          "contextSentence": "But she never regrets her decision to be an ER doctor.",
+          "isTextbook": true
+        },
+        {
+          "word": "decision",
+          "phonetic": "/dɪˈsɪʒən/",
+          "definition": "n. 决定，抉择",
+          "enDef": "a choice that you make about something after thinking about several possibilities.",
+          "collocations": [
+            "make a decision (做决定)",
+            "reach a decision (达成决议)",
+            "a tough decision (艰难的抉择)"
+          ],
+          "contextSentence": "But she never regrets her decision to be an ER doctor.",
+          "isTextbook": true
+        },
+        {
+          "word": "support",
+          "phonetic": "/səˈpɔːt/",
+          "definition": "n. 支持",
+          "enDef": "To bear by being under; to keep from falling; to uphold; to sustain, in a literal or physical sense; to prop up; to bear the weight of; as, a pillar supports a structure; an abutme...",
+          "collocations": [
+            "support sth.",
+            "support with care"
+          ],
+          "contextSentence": "I'm very thankful for their support,\" she says.",
+          "isTextbook": true
+        },
+        {
+          "word": "medical",
+          "phonetic": "/ˈmedɪkəl/",
+          "definition": "adj. 医学的；医疗的",
+          "enDef": "Of, pertaining to, or having to do with, the art of healing disease, or the science of medicine; as, the medical profession; medical services; a medical dictionary; medical jurispr...",
+          "collocations": [
+            "a very medical person/thing",
+            "medical condition"
+          ],
+          "contextSentence": "Leng is only one of millions of medical workers in China.",
+          "isTextbook": true
+        },
+        {
+          "word": "firework",
+          "phonetic": "/ˈfaɪəwɜːk/",
+          "definition": "n. 烟火，烟花",
+          "enDef": "A device for producing a striking display of light, or a figure or figures in plain or colored fire, by the combustion of materials that burn in some peculiar manner, as gunpowder,...",
+          "collocations": [
+            "the firework of sth.",
+            "major firework"
+          ],
+          "contextSentence": "In the heart of every patient, their hard work shines brighter than fireworks.",
+          "isTextbook": true
+        }
+      ]
+    },
+    {
+      "unitKey": "Unit 5",
+      "title": "七上 Unit 5 · The power of plants",
+      "content": "【Reading 1】Within a plant\n\nIt's quarter past seven. Here's Worker No. 55 in his green uniform. He's going to start work in the plant.\n\nHe works in Workshop 1001 in the Leaf. There are 20 to 100 workers in each workshop. They collect sunlight and CO2 during the day. Now workers from the Root send up water. The water will rise up to the Leaf through the Stem. Then workers in the Leaf will mix water, CO2 and sunlight.\n\nWhat are they going to produce? Most importantly (for them), there will be sugar! It's useful for the growth of the plant. Another product will be oxygen, but the plant doesn't need much of it. It means a lot to animals and humans, though – they need it to breathe!\n\nThe workers work hard. Soon it's going to get dark. They will take a rest.\n\nThere are millions of plants on earth. They give more than food and oxygen. Without plants, the natural world would be very different!\n\n【Reading 2】What's your cup of tea?\n\nWhat is the most popular drink in the world after water? The answer is tea. It is not only good for our health, but also a key part of many cultures. What does tea mean to you?\n\nFeng Tao:\nIn Chengdu, we have as many teahouses as leaves in a cup of tea! Grandpa used to take me to the teahouse. He and his friends drank tea and shared their news. Now I study abroad. Most of my classmates prefer coffee, but I will always choose green tea. It's more than a drink for me. A cup of warm tea always makes me feel like I'm back home.\n\nEmma Jones:\nIt's no secret that Brits love afternoon tea. But actually, we drink tea all day. My husband can drink eight cups a day! When my kids were young, I always made tea for them after school. Now they're adults, but they come back every weekend. We chat and relax in the yard with black tea and biscuits. It's our way of connecting.",
+      "words": [
+        {
+          "word": "within",
+          "phonetic": "/wɪðˈɪn/",
+          "definition": "prep. 在（建筑或 地区）里",
+          "enDef": "In the inner or interior part of; inside of; not without; as, within doors. O, unhappy youth! Come not within these doors; within this roof The enemy of all your graces lives. Shak...",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Unit 5 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "quarter",
+          "phonetic": "/ˈkwɔːtə/",
+          "definition": "n. 一刻钟，十五分钟",
+          "enDef": "One of four equal parts into which anything is divided, or is regarded as divided; a fourth part or portion; as, a quarter of a dollar, of a pound, of a yard, of an hour, etc. Henc...",
+          "collocations": [
+            "the quarter of sth.",
+            "major quarter"
+          ],
+          "contextSentence": "It's quarter past seven.",
+          "isTextbook": true
+        },
+        {
+          "word": "workshop",
+          "phonetic": "/ˈwɜːkʃɒp/",
+          "definition": "n. 车间，工场",
+          "enDef": "A shop where any manufacture or handiwork is carried on.",
+          "collocations": [
+            "the workshop of sth.",
+            "major workshop"
+          ],
+          "contextSentence": "He works in Workshop 1001 in the Leaf.",
+          "isTextbook": true
+        },
+        {
+          "word": "leaf",
+          "phonetic": "/liːf/",
+          "definition": "n. 叶，叶子",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "He works in Workshop 1001 in the Leaf.",
+          "isTextbook": true
+        },
+        {
+          "word": "each",
+          "phonetic": "/iːtʃ/",
+          "definition": "det.（两个或两个以上 物或人中的）每个，各",
+          "enDef": "Every one of the two or more individuals composing a number of objects, considered separately from the rest. It is used either with or without a following noun; as, each of you or ...",
+          "collocations": [
+            "the each of sth.",
+            "major each"
+          ],
+          "contextSentence": "There are 20 to 100 workers in each workshop.",
+          "isTextbook": true
+        },
+        {
+          "word": "collect",
+          "phonetic": "/kəˈlekt/",
+          "definition": "v. 收集，采集；使集中",
+          "enDef": "To gather into one body or place; to assemble or bring together; to obtain by gathering. A band of men Collected choicely from each country. Shak. 'Tis memory alone that enriches t...",
+          "collocations": [
+            "the collect of sth.",
+            "major collect"
+          ],
+          "contextSentence": "They collect sunlight and CO2 during the day.",
+          "isTextbook": true
+        },
+        {
+          "word": "root",
+          "phonetic": "/ruːt/",
+          "definition": "n. 根",
+          "enDef": "To turn up the earth with the snout, as swine. 2. Hence, to seek for favor or advancement by low arts or groveling servility; to fawn servilely.",
+          "collocations": [
+            "the root of sth.",
+            "major root"
+          ],
+          "contextSentence": "Now workers from the Root send up water.",
+          "isTextbook": true
+        },
+        {
+          "word": "send",
+          "phonetic": "/send/",
+          "definition": "v. 送出，发出",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Now workers from the Root send up water.",
+          "isTextbook": true
+        },
+        {
+          "word": "rise",
+          "phonetic": "/raɪz/",
+          "definition": "v. 升高，上升",
+          "enDef": "To move from a lower position to a higher; to ascend; to mount up. Specifically: -- (a) To go upward by walking, climbing, flying, or any other voluntary motion; as, a bird rises i...",
+          "collocations": [
+            "the rise of sth.",
+            "major rise"
+          ],
+          "contextSentence": "The water will rise up to the Leaf through the Stem.",
+          "isTextbook": true
+        },
+        {
+          "word": "stem",
+          "phonetic": "/stem/",
+          "definition": "n.（植物的）茎，梗，柄",
+          "enDef": "To gleam. [Obs.] His head bald, that shone as any glass, . . . [And] stemed as a furnace of a leed [caldron]. Chaucer.",
+          "collocations": [
+            "the stem of sth.",
+            "major stem"
+          ],
+          "contextSentence": "The water will rise up to the Leaf through the Stem.",
+          "isTextbook": true
+        },
+        {
+          "word": "mix",
+          "phonetic": "/mɪks/",
+          "definition": "v.（使）混合",
+          "enDef": "To cause a promiscuous interpenetration of the parts of, as of two or more substances with each other, or of one substance with others; to unite or blend into one mass or compound,...",
+          "collocations": [
+            "mix sth.",
+            "mix with care"
+          ],
+          "contextSentence": "Then workers in the Leaf will mix water, CO2 and sunlight.",
+          "isTextbook": true
+        },
+        {
+          "word": "produce",
+          "phonetic": "/prəˈdjuːs/",
+          "definition": "v.（自然地）生产，产生，出产",
+          "enDef": "To bring forward; to lead forth; to offer to view or notice; to exhibit; to show; as, to produce a witness or evidence in court. Produce your cause, saith the Lord. Isa. xli. 21. Y...",
+          "collocations": [
+            "produce sth.",
+            "produce with care"
+          ],
+          "contextSentence": "What are they going to produce?",
+          "isTextbook": true
+        },
+        {
+          "word": "sugar",
+          "phonetic": "/ˈʃʊɡə/",
+          "definition": "n. 糖",
+          "enDef": "A sweet white (or brownish yellow) crystalline substance, of a sandy or granular consistency, obtained by crystallizing the evaporated juice of certain plants, as the sugar cane, s...",
+          "collocations": [
+            "the sugar of sth.",
+            "major sugar"
+          ],
+          "contextSentence": "Most importantly (for them), there will be sugar!",
+          "isTextbook": true
+        },
+        {
+          "word": "product",
+          "phonetic": "/ˈprɒdʌkt/",
+          "definition": "n.（自然过程或 化学反应的）生成物",
+          "enDef": "Anything that is produced, whether as the result of generation, growth, labor, or thought, or by the operation of involuntary causes; as, the products of the season, or of the farm...",
+          "collocations": [
+            "new product (新产品)",
+            "product quality (产品质量)",
+            "consumer products (消费品)",
+            "product development (产品研发)"
+          ],
+          "contextSentence": "Another product will be oxygen, but the plant doesn't need much of it.",
+          "isTextbook": true
+        },
+        {
+          "word": "oxygen",
+          "phonetic": "/ˈɒksɪdʒən/",
+          "definition": "n. 氧",
+          "enDef": "(Chem.)  A colorless, tasteless, odorless, gaseous element occurring in the free state in the atmosphere, of which it forms about 23 per cent by weight and about 21 per cent by vol...",
+          "collocations": [
+            "the oxygen of sth.",
+            "major oxygen"
+          ],
+          "contextSentence": "Another product will be oxygen, but the plant doesn't need much of it.",
+          "isTextbook": true
+        },
+        {
+          "word": "human",
+          "phonetic": "/ˈhjuːmən/",
+          "definition": "n. 人类；人",
+          "enDef": "Belonging to man or mankind; having the qualities or attributes of a man; of or pertaining to man or to the race of man; as, a human voice; human shape; human nature; human sacrifi...",
+          "collocations": [
+            "the human of sth.",
+            "major human"
+          ],
+          "contextSentence": "It means a lot to animals and humans, though – they need it to breathe!",
+          "isTextbook": true
+        },
+        {
+          "word": "though",
+          "phonetic": "/ðəʊ/",
+          "definition": "adv. 可是，不过，然而",
+          "enDef": "Granting, admitting, or supposing that; notwithstanding that; if. Though he slay me, yet will I trust in him. Job xiii. 15. Not that I so affirm, though so it seem. Milton. Note: I...",
+          "collocations": [],
+          "contextSentence": "It means a lot to animals and humans, though – they need it to breathe!",
+          "isTextbook": true
+        },
+        {
+          "word": "breathe",
+          "phonetic": "/briːð/",
+          "definition": "v. 呼吸",
+          "enDef": "To respire; to inhale and exhale air; hence;, to live. \"I am in health, I breathe.\" Shak. Breathes there a man with soul so dead Sir W. Scott. 2. To take breath; to rest from actio...",
+          "collocations": [
+            "the breathe of sth.",
+            "major breathe"
+          ],
+          "contextSentence": "It means a lot to animals and humans, though – they need it to breathe!",
+          "isTextbook": true
+        },
+        {
+          "word": "soon",
+          "phonetic": "/suːn/",
+          "definition": "adv. 不久，即刻，很快",
+          "enDef": "In a short time; shortly after any time specified or supposed; as, soon after sunrise. \"Sooner said than done.\" Old Proverb. \"As soon as it might be.\" Chaucer. She finished, and th...",
+          "collocations": [
+            "the soon of sth.",
+            "major soon"
+          ],
+          "contextSentence": "Soon it's going to get dark.",
+          "isTextbook": true
+        },
+        {
+          "word": "dark",
+          "phonetic": "/dɑːk/",
+          "definition": "adj. 昏暗的；黑暗的",
+          "enDef": "Destitute, or partially destitute, of light; not receiving, reflecting, or radiating light; wholly or partially black, or of some deep shade of color; not light-colored; as, a dark...",
+          "collocations": [
+            "a very dark person/thing",
+            "dark condition"
+          ],
+          "contextSentence": "Soon it's going to get dark.",
+          "isTextbook": true
+        },
+        {
+          "word": "rest",
+          "phonetic": "/rest/",
+          "definition": "n. 休息（时间）",
+          "enDef": "To arrest. [Obs.]",
+          "collocations": [
+            "the rest of sth.",
+            "major rest"
+          ],
+          "contextSentence": "They will take a rest.",
+          "isTextbook": true
+        },
+        {
+          "word": "natural",
+          "phonetic": "/ˈnætʃərəl/",
+          "definition": "adj. 自然的，天然的",
+          "enDef": "Fixed or determined by nature; pertaining to the constitution of a thing; belonging to native character; according to nature; essential; characteristic; not artifical, foreign, ass...",
+          "collocations": [
+            "a very natural person/thing",
+            "natural condition"
+          ],
+          "contextSentence": "Without plants, the natural world would be very different!",
+          "isTextbook": true
+        },
+        {
+          "word": "seed",
+          "phonetic": "/siːd/",
+          "definition": "n. 种子，籽",
+          "enDef": "(Bot.) (a) A ripened ovule, consisting of an embryo with one or more integuments, or coverings; as, an apple seed; a currant seed. By germination it produces a new plant. (b) Any s...",
+          "collocations": [
+            "the seed of sth.",
+            "major seed"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 5 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "grow",
+          "phonetic": "/ɡrəʊ/",
+          "definition": "v. 生长",
+          "enDef": "To increase in size by a natural and organic process; to increase in bulk by the gradual assimilation of new matter into the living organism; -- said of animals and vegetables and ...",
+          "collocations": [
+            "grow sth.",
+            "grow with care"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 5 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "part",
+          "phonetic": "/pɑːt/",
+          "definition": "n. 部分",
+          "enDef": "One of the portions, equal or unequal, into which anything is divided, or regarded as divided; something less than a whole; a number, quantity, mass, or the like, regarded as going...",
+          "collocations": [
+            "the part of sth.",
+            "major part"
+          ],
+          "contextSentence": "It is not only good for our health, but also a key part of many cultures.",
+          "isTextbook": true
+        },
+        {
+          "word": "rainforest",
+          "phonetic": "/ˈreɪnfɒrɪst/",
+          "definition": "n.（热带）雨林",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Unit 5 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "culture",
+          "phonetic": "/ˈkʌltʃə/",
+          "definition": "n. 文化",
+          "enDef": "The act or practice of cultivating, or of preparing the earth for seed and raising crops by tillage; as, the culture of the soil. 2. The act of, or any labor or means employed for,...",
+          "collocations": [
+            "the culture of sth.",
+            "major culture"
+          ],
+          "contextSentence": "It is not only good for our health, but also a key part of many cultures.",
+          "isTextbook": true
+        },
+        {
+          "word": "corn silk",
+          "phonetic": "",
+          "definition": "玉米须",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Unit 5 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "health",
+          "phonetic": "/helθ/",
+          "definition": "n. 健康（状况）",
+          "enDef": "The state of being hale, sound, or whole, in body, mind, or soul; especially, the state of being free from physical disease or pain. There is no health in us. Book of Common Prayer...",
+          "collocations": [
+            "the health of sth.",
+            "major health"
+          ],
+          "contextSentence": "It is not only good for our health, but also a key part of many cultures.",
+          "isTextbook": true
+        },
+        {
+          "word": "rose",
+          "phonetic": "/rəʊz/",
+          "definition": "n. 玫瑰；蔷薇",
+          "enDef": "imp. of Rise.",
+          "collocations": [
+            "the rose of sth.",
+            "major rose"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 5 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "cotton",
+          "phonetic": "/ˈkɒtn/",
+          "definition": "n. 棉花",
+          "enDef": "A soft, downy substance, resembling fine wool, consisting of the unicellular twisted hairs which grow on the seeds of the cotton plant. Long-staple cotton has a fiber sometimes alm...",
+          "collocations": [
+            "the cotton of sth.",
+            "major cotton"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 5 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "bamboo",
+          "phonetic": "/ˌbæmˈbuː/",
+          "definition": "n. 竹，竹子",
+          "enDef": "A plant of the family of grasses, and genus Bambusa, growing in tropical countries. Note: The most useful species is Bambusa arundinacea, which has a woody, hollow, round, straight...",
+          "collocations": [
+            "the bamboo of sth.",
+            "major bamboo"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 5 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "popular",
+          "phonetic": "/ˈpɒpjələ/",
+          "definition": "adj. 受大众喜爱的，受欢迎的",
+          "enDef": "Of or pertaining to the common people, or to the whole body of the people, as distinguished from a select portion; as, the popular voice; popular elections. \"Popular states.\" Bacon...",
+          "collocations": [
+            "a very popular person/thing",
+            "popular condition"
+          ],
+          "contextSentence": "What is the most popular drink in the world after water?",
+          "isTextbook": true
+        },
+        {
+          "word": "key",
+          "phonetic": "/kiː/",
+          "definition": "adj. 至关重要的；必不可少的",
+          "enDef": "An instrument by means of which the bolt of a lock is shot or drawn; usually, a removable metal instrument fitted to the mechanism of a particular lock and operated by turning in i...",
+          "collocations": [
+            "the key of sth.",
+            "major key"
+          ],
+          "contextSentence": "It is not only good for our health, but also a key part of many cultures.",
+          "isTextbook": true
+        },
+        {
+          "word": "news",
+          "phonetic": "/njuːz/",
+          "definition": "n. 消息",
+          "enDef": "A report of recent occurences; information of something that has lately taken place, or of something before unknown; fresh tindings; recent intelligence. Evil news rides post, whil...",
+          "collocations": [
+            "the news of sth.",
+            "major news"
+          ],
+          "contextSentence": "He and his friends drank tea and shared their news.",
+          "isTextbook": true
+        },
+        {
+          "word": "prefer",
+          "phonetic": "/prɪˈfɜː/",
+          "definition": "v. 更喜欢",
+          "enDef": "To carry or bring (something) forward, or before one; hence, to bring for consideration, acceptance, judgment, etc.; to offer; to present; to proffer; to address; -- said especiall...",
+          "collocations": [
+            "prefer sth.",
+            "prefer with care"
+          ],
+          "contextSentence": "Most of my classmates prefer coffee, but I will always choose green tea.",
+          "isTextbook": true
+        },
+        {
+          "word": "coffee",
+          "phonetic": "/ˈkɒfi/",
+          "definition": "n. 咖啡",
+          "enDef": "The \"beans\" or \"berries\" (pyrenes) obtained from the drupes of a small evergreen tree of the genus Coffea, growing in Abyssinia, Arabia, Persia, and other warm regions of Asia and ...",
+          "collocations": [
+            "the coffee of sth.",
+            "major coffee"
+          ],
+          "contextSentence": "Most of my classmates prefer coffee, but I will always choose green tea.",
+          "isTextbook": true
+        },
+        {
+          "word": "secret",
+          "phonetic": "/ˈsiːkrɪt/",
+          "definition": "n. 秘密",
+          "enDef": "Hidden; concealed; as, secret treasure; secret plans; a secret vow. Shak. The secret things belong unto the Lord our God; but those things which are revealed belong unto us. Deut. ...",
+          "collocations": [
+            "the secret of sth.",
+            "major secret"
+          ],
+          "contextSentence": "It's no secret that Brits love afternoon tea.",
+          "isTextbook": true
+        },
+        {
+          "word": "husband",
+          "phonetic": "/ˈhʌzbənd/",
+          "definition": "n. 丈夫",
+          "enDef": "The male head of a household; one who orders the economy of a family. [Obs.] 2. A cultivator; a tiller; a husbandman. [Obs.] Shak. The painful husband, plowing up his ground. Hakew...",
+          "collocations": [
+            "the husband of sth.",
+            "major husband"
+          ],
+          "contextSentence": "My husband can drink eight cups a day!",
+          "isTextbook": true
+        },
+        {
+          "word": "adult",
+          "phonetic": "/ˈædʌlt/",
+          "definition": "n. 成人，成年人",
+          "enDef": "Having arrived at maturity, or to full size and strength; matured; as, an adult person or plant; an adult ape; an adult age.",
+          "collocations": [
+            "a very adult person/thing",
+            "adult condition"
+          ],
+          "contextSentence": "Now they're adults, but they come back every weekend.",
+          "isTextbook": true
+        },
+        {
+          "word": "weekend",
+          "phonetic": "/ˌwiːkˈend/",
+          "definition": "n. 周末",
+          "enDef": "",
+          "collocations": [
+            "the weekend of sth.",
+            "major weekend"
+          ],
+          "contextSentence": "Now they're adults, but they come back every weekend.",
+          "isTextbook": true
+        },
+        {
+          "word": "chat",
+          "phonetic": "/tʃæt/",
+          "definition": "v. 闲聊，闲谈，聊天",
+          "enDef": "To talk in a light and familiar manner; to converse without form or ceremony; to gossip. Shak. To chat a while on their adventures. Dryden. Syn. -- To talk; chatter; gossip; conver...",
+          "collocations": [
+            "the chat of sth.",
+            "major chat"
+          ],
+          "contextSentence": "We chat and relax in the yard with black tea and biscuits.",
+          "isTextbook": true
+        },
+        {
+          "word": "relax",
+          "phonetic": "/rɪˈlæks/",
+          "definition": "v. 放松，休息",
+          "enDef": "To make lax or loose; to make less close, firm, rigid, tense, or the like; to slacken; to loosen; to open; as, to relax a rope or cord; to relax the muscles or sinews. Horror . . ....",
+          "collocations": [
+            "relax sth.",
+            "relax with care"
+          ],
+          "contextSentence": "We chat and relax in the yard with black tea and biscuits.",
+          "isTextbook": true
+        },
+        {
+          "word": "yard",
+          "phonetic": "/jɑːd/",
+          "definition": "n. 庭院",
+          "enDef": "A rod; a stick; a staff. [Obs.] P. Plowman. If men smote it with a yerde. Chaucer. 2. A branch; a twig. [Obs.] The bitter frosts with the sleet and rain Destroyed hath the green in...",
+          "collocations": [
+            "the yard of sth.",
+            "major yard"
+          ],
+          "contextSentence": "We chat and relax in the yard with black tea and biscuits.",
+          "isTextbook": true
+        },
+        {
+          "word": "biscuit",
+          "phonetic": "/ˈbɪskɪt/",
+          "definition": "n. 饼干",
+          "enDef": "A kind of unraised bread, of many varieties, plain, sweet, or fancy, formed into flat cakes, and bakes hard; as, ship biscuit. According to military practice, the bread or biscuit ...",
+          "collocations": [
+            "the biscuit of sth.",
+            "major biscuit"
+          ],
+          "contextSentence": "We chat and relax in the yard with black tea and biscuits.",
+          "isTextbook": true
+        },
+        {
+          "word": "connect",
+          "phonetic": "/kəˈnekt/",
+          "definition": "v. 沟通；连接",
+          "enDef": "To join, or fasten together, as by something intervening; to associate; to combine; to unite or link together; to establish a bond or relation between. He fills, he bounds, connect...",
+          "collocations": [
+            "the connect of sth.",
+            "major connect"
+          ],
+          "contextSentence": "It's our way of connecting.",
+          "isTextbook": true
+        }
+      ]
+    },
+    {
+      "unitKey": "Unit 6",
+      "title": "七上 Unit 6 · Fantastic friends",
+      "content": "【Reading 1】Pigeon surprise\n\nDay 1\nWe're studying birds for Bird Week at school. Some lucky kids got penguins. But I have to write about... pigeons!\n\nDay 2\nI'm watching pigeons in the park now. They just knock around – for the whole morning! They leave droppings here and there. Pigeons are BORING and DIRTY!\nA girl is feeding them. Argh! The birds are flying madly to her. They're SCARY!\n\nDay 3\nI'm doing some online research. Pigeons can recognise themselves in mirrors. How surprising! Are they so clever? I'd better go and watch them again...\n\nDay 4\nI'm back at the park again. Oh! That pigeon is looking at itself in the water! Maybe I was wrong about pigeons.\n\nDay 5\nI'm reading in the library now. Oh, there are over 200 kinds of pigeons. Some can fly several thousand kilometres and don't get lost. They can also fly at speeds of over 100 km per hour. That's as fast as my dad's car!\nWell, pigeons aren't boring or scary. They are AMAZING – I just didn't know enough about them!\n\n【Reading 2】As dead as a dodo\n\nAre you looking at me? Do you know me? I'm a dodo! You may think I'm just a character in Alice's Adventures in Wonderland. Actually, there used to be thousands of us – for real. But now you can only see us in museums.\n\nWe lived on an island in the Indian Ocean. In the happy old days, there was plenty of food to eat. All the other animals were friendly. What a peaceful and safe life!\n\nHowever, in 1598, humans arrived. They cut down the trees and our lovely forest was gone. They hunted us because we were slow and couldn't fly. What's more, their pigs, cats and dogs ate our eggs. As a result, we soon died out.\n\nSo today we are standing in museums around the world. When you see us, please remember our sad story. The world is full of fantastic animals. Please try your best to help them. Make them as happy as a clam, not as dead as a dodo.",
+      "words": [
+        {
+          "word": "pigeon",
+          "phonetic": "/ˈpɪdʒɪn/",
+          "definition": "n. 鸽子",
+          "enDef": "(Zoöl.)  Any bird of the order Columbæ, of which numerous species occur in nearly all parts of the world. Note: The common domestic pigeon, or dove, was derived from the Old World ...",
+          "collocations": [
+            "the pigeon of sth.",
+            "major pigeon"
+          ],
+          "contextSentence": "That pigeon is looking at itself in the water!",
+          "isTextbook": true
+        },
+        {
+          "word": "surprise",
+          "phonetic": "/səˈpraɪz/",
+          "definition": "n. 意想不到的事",
+          "enDef": "The act of coming upon, or taking, unawares; the act of seizing unexpectedly; surprisal; as, the fort was taken by surprise. 2. The state of being surprised, or taken unawares, by ...",
+          "collocations": [
+            "surprise sth.",
+            "surprise with care"
+          ],
+          "contextSentence": "How surprising!",
+          "isTextbook": true
+        },
+        {
+          "word": "knock around",
+          "phonetic": "",
+          "definition": "（在某处）悠闲地度过",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "They just knock around – for the whole morning!",
+          "isTextbook": true
+        },
+        {
+          "word": "droppings",
+          "phonetic": "/ˈdrɒpɪŋz/",
+          "definition": "n.（兽或鸟的）粪",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "They leave droppings here and there.",
+          "isTextbook": true
+        },
+        {
+          "word": "boring",
+          "phonetic": "/ˈbɔːrɪŋ/",
+          "definition": "adj. 无趣的，无聊的，乏味的",
+          "enDef": "The act or process of one who, or that which, bores; as, the boring of cannon; the boring of piles and ship timbers by certain marine mollusks. One of the most important applicatio...",
+          "collocations": [
+            "a very boring person/thing",
+            "boring condition"
+          ],
+          "contextSentence": "Pigeons are BORING and DIRTY!",
+          "isTextbook": true
+        },
+        {
+          "word": "feed",
+          "phonetic": "/fiːd/",
+          "definition": "v. 喂养，饲养，给 …… 食物",
+          "enDef": "To give food to; to supply with nourishment; to satisfy the physical huger of. If thine enemy hunger, feed him. Rom. xii. 20. Unreasonable reatures feed their young. Shak. 2. To sa...",
+          "collocations": [
+            "the feed of sth.",
+            "major feed"
+          ],
+          "contextSentence": "A girl is feeding them.",
+          "isTextbook": true
+        },
+        {
+          "word": "madly",
+          "phonetic": "/ˈmædli/",
+          "definition": "adv. 发狂地；无法控制地",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "The birds are flying madly to her.",
+          "isTextbook": true
+        },
+        {
+          "word": "scary",
+          "phonetic": "/ˈskeəri/",
+          "definition": "adj. 可怕的，骇人的，恐怖的",
+          "enDef": "Barren land having only a thin coat of grass. [Prov. Eng.]",
+          "collocations": [
+            "a very scary person/thing",
+            "scary condition"
+          ],
+          "contextSentence": "They're SCARY!",
+          "isTextbook": true
+        },
+        {
+          "word": "research",
+          "phonetic": "/rɪˈsɜːtʃ/",
+          "definition": "n. 研究，调查",
+          "enDef": "Diligent inquiry or examination in seeking facts or principles; laborius or continued search after truth; as, researches of human wisdom. The dearest interests of parties have freq...",
+          "collocations": [
+            "the research of sth.",
+            "major research"
+          ],
+          "contextSentence": "I'm doing some online research.",
+          "isTextbook": true
+        },
+        {
+          "word": "recognise",
+          "phonetic": "/ˈrekəɡnaɪz/",
+          "definition": "v. 认出；认识；辨认出",
+          "enDef": "",
+          "collocations": [
+            "recognise sth.",
+            "recognise with care"
+          ],
+          "contextSentence": "Pigeons can recognise themselves in mirrors.",
+          "isTextbook": true
+        },
+        {
+          "word": "themselves",
+          "phonetic": "/ðəmˈselvz/",
+          "definition": "pron. 它们 自己；他们自己；她们自己",
+          "enDef": "The plural of himself, herself, and itself. See Himself, Herself, Itself.",
+          "collocations": [],
+          "contextSentence": "Pigeons can recognise themselves in mirrors.",
+          "isTextbook": true
+        },
+        {
+          "word": "mirror",
+          "phonetic": "/ˈmɪrə/",
+          "definition": "n. 镜子",
+          "enDef": "A looking-glass or a speculum; any glass or polished substance that forms images by the reflection of rays of light. And in her hand she held a mirror bright, Wherein her face she ...",
+          "collocations": [
+            "the mirror of sth.",
+            "major mirror"
+          ],
+          "contextSentence": "Pigeons can recognise themselves in mirrors.",
+          "isTextbook": true
+        },
+        {
+          "word": "itself",
+          "phonetic": "/ɪtˈself/",
+          "definition": "pron. 自己，自身",
+          "enDef": "The neuter reciprocal pronoun of It; as, the thing is good in itself; it stands by itself. Borrowing of foreigners, in itself, makes not the kingdom rich or poor. Locke.",
+          "collocations": [],
+          "contextSentence": "That pigeon is looking at itself in the water!",
+          "isTextbook": true
+        },
+        {
+          "word": "maybe",
+          "phonetic": "/ˈmeɪbi/",
+          "definition": "adv. 也许，大概，可能",
+          "enDef": "Perhaps; possibly; peradventure. Maybe the amorous count solicits her. Shak. In a liberal and, maybe, somewhat reckless way. Tylor.",
+          "collocations": [
+            "the maybe of sth.",
+            "major maybe"
+          ],
+          "contextSentence": "Maybe I was wrong about pigeons.",
+          "isTextbook": true
+        },
+        {
+          "word": "several",
+          "phonetic": "/ˈsevərəl/",
+          "definition": "det. 几个，数个，一些",
+          "enDef": "Separate; distinct; particular; single. Each several ship a victory did gain. Dryden. Each might his several province well command, Would all but stoop to what they understand. Pop...",
+          "collocations": [],
+          "contextSentence": "Some can fly several thousand kilometres and don't get lost.",
+          "isTextbook": true
+        },
+        {
+          "word": "kilometre",
+          "phonetic": "/ˈkɪləˌmiːtə/",
+          "definition": "n. 千米，公里",
+          "enDef": "A measure of length, being a thousand meters. It is equal to 3,280.8 feet, or 62137 of a mile.",
+          "collocations": [],
+          "contextSentence": "Some can fly several thousand kilometres and don't get lost.",
+          "isTextbook": true
+        },
+        {
+          "word": "get lost",
+          "phonetic": "",
+          "definition": "迷路",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Some can fly several thousand kilometres and don't get lost.",
+          "isTextbook": true
+        },
+        {
+          "word": "speed",
+          "phonetic": "/spiːd/",
+          "definition": "n. 速度，速率",
+          "enDef": "Prosperity in an undertaking; favorable issue; success. \"For common speed.\" Chaucer. O Lord God of my master Abraham, I pray thee, send me good speed this day. Gen. xxiv. 12. 2. Th...",
+          "collocations": [
+            "the speed of sth.",
+            "major speed"
+          ],
+          "contextSentence": "They can also fly at speeds of over 100 km per hour.",
+          "isTextbook": true
+        },
+        {
+          "word": "amazing",
+          "phonetic": "/əˈmeɪzɪŋ/",
+          "definition": "adj. 惊人的；了不起的",
+          "enDef": "Causing amazement; very wonderful; as, amazing grace. -- A*maz\"ing*ly, adv.",
+          "collocations": [
+            "a very amazing person/thing",
+            "amazing condition"
+          ],
+          "contextSentence": "They are AMAZING – I just didn't know enough about them!",
+          "isTextbook": true
+        },
+        {
+          "word": "enough",
+          "phonetic": "/ɪˈnʌf/",
+          "definition": "pron. 足够",
+          "enDef": "Satisfying desire; giving content; adequate to meet the want; sufficient; -- usually, and more elegantly, following the noun to which it belongs. How many hired servants of my fath...",
+          "collocations": [],
+          "contextSentence": "They are AMAZING – I just didn't know enough about them!",
+          "isTextbook": true
+        },
+        {
+          "word": "beaver",
+          "phonetic": "/ˈbiːvə/",
+          "definition": "n. 河狸，海狸",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "（外研版七年级上册 Unit 6 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "wolf",
+          "phonetic": "/wʊlf/",
+          "definition": "n. 狼",
+          "enDef": "(Zoöl.)  Any one of several species of wild and savage carnivores belonging to the genus Canis and closely allied to the common dog. The best-known and most destructive species are...",
+          "collocations": [
+            "the wolf of sth.",
+            "major wolf"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 6 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "engineer",
+          "phonetic": "/ˌendʒəˈnɪə/",
+          "definition": "n. 工程师；设计师",
+          "enDef": "A person skilled in the principles and practice of any branch of engineering. See under Engineering, n. 2. One who manages as engine, particularly a steam engine; an engine driver....",
+          "collocations": [
+            "the engineer of sth.",
+            "major engineer"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 6 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "hero",
+          "phonetic": "/ˈhɪərəʊ/",
+          "definition": "n. 英雄",
+          "enDef": "(Myth.)  An illustrious man, supposed to be exalted, after death, to a place among the gods; a demigod, as Hercules. 2. A man of distinguished valor or enterprise in danger, or for...",
+          "collocations": [
+            "the hero of sth.",
+            "major hero"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 6 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "rescue",
+          "phonetic": "/ˈreskjuː/",
+          "definition": "n. 营救，救援",
+          "enDef": "To free or deliver from any confinement, violence, danger, or evil; to liberate from actual restraint; to remove or withdraw from a state of exposure to evil; as, to rescue a priso...",
+          "collocations": [
+            "rescue sth.",
+            "rescue with care"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 6 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "earthquake",
+          "phonetic": "/ˈɜːθkweɪk/",
+          "definition": "n. 地震",
+          "enDef": "A shaking, trembling, or concussion of the earth, due to subterranean causes, often accompanied by a rumbling noise. The wave of shock sometimes traverses half a hemisphere, destro...",
+          "collocations": [
+            "the earthquake of sth.",
+            "major earthquake"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 6 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "missing",
+          "phonetic": "/ˈmɪsɪŋ/",
+          "definition": "adj. 找不到的",
+          "enDef": "Absent from the place where it was expected to be found; lost; wanting; not present when called or looked for. Neither was there aught missing unto them. 1 Sam. xxv. 7. For a time ...",
+          "collocations": [
+            "a very missing person/thing",
+            "missing condition"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 6 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "save",
+          "phonetic": "/seɪv/",
+          "definition": "v. 救，拯救，挽救",
+          "enDef": "The herb sage, or salvia. [Obs.] Chaucer.",
+          "collocations": [
+            "save sth.",
+            "save with care"
+          ],
+          "contextSentence": "（外研版七年级上册 Unit 6 课本重点词汇）",
+          "isTextbook": true
+        },
+        {
+          "word": "dead",
+          "phonetic": "/ded/",
+          "definition": "adj. 死的，去世的",
+          "enDef": "Deprived of life; -- opposed to alive and living; reduced to that state of a being in which the organs of motion and life have irrevocably ceased to perform their functions; as, a ...",
+          "collocations": [
+            "a very dead person/thing",
+            "dead condition"
+          ],
+          "contextSentence": "Make them as happy as a clam, not as dead as a dodo.",
+          "isTextbook": true
+        },
+        {
+          "word": "dodo",
+          "phonetic": "/ˈdəʊdəʊ/",
+          "definition": "n. 渡渡鸟",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "I'm a dodo!",
+          "isTextbook": true
+        },
+        {
+          "word": "as dead as a dodo",
+          "phonetic": "",
+          "definition": "彻底死亡",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Make them as happy as a clam, not as dead as a dodo.",
+          "isTextbook": true
+        },
+        {
+          "word": "character",
+          "phonetic": "/ˈkærəktə/",
+          "definition": "n.（书、剧本、电影中的）人物，角色",
+          "enDef": "A distinctive mark; a letter, figure, or symbol. It were much to be wished that there were throughout the world but one sort of character for each letter to express it to the eye. ...",
+          "collocations": [
+            "the character of sth.",
+            "major character"
+          ],
+          "contextSentence": "You may think I'm just a character in Alice's Adventures in Wonderland.",
+          "isTextbook": true
+        },
+        {
+          "word": "museum",
+          "phonetic": "/mjuːˈziəm/",
+          "definition": "n. 博物馆，博物院",
+          "enDef": "A repository or a collection of natural, scientific, or literary curiosities, or of works of art. Museum beetle, Museum pest. (Zoöl.) See Anthrenus.",
+          "collocations": [
+            "the museum of sth.",
+            "major museum"
+          ],
+          "contextSentence": "But now you can only see us in museums.",
+          "isTextbook": true
+        },
+        {
+          "word": "island",
+          "phonetic": "/ˈaɪlənd/",
+          "definition": "n. 岛，岛屿",
+          "enDef": "A tract of land surrounded by water, and smaller than a continent. Cf. Continent. 2. Anything regarded as resembling an island; as, an island of ice. 3. (Zoöl.)  See Isle, n., 2. I...",
+          "collocations": [
+            "the island of sth.",
+            "major island"
+          ],
+          "contextSentence": "We lived on an island in the Indian Ocean.",
+          "isTextbook": true
+        },
+        {
+          "word": "ocean",
+          "phonetic": "/ˈəʊʃən/",
+          "definition": "n. 海洋，大海",
+          "enDef": "The whole body of salt water which covers more than three fifths of the surface of the globe; -- called also the sea, or great sea. Like the odor of brine from the ocean Comes the ...",
+          "collocations": [
+            "the ocean of sth.",
+            "major ocean"
+          ],
+          "contextSentence": "We lived on an island in the Indian Ocean.",
+          "isTextbook": true
+        },
+        {
+          "word": "plenty",
+          "phonetic": "/ˈplenti/",
+          "definition": "pron. 丰富，充足，众多，大量",
+          "enDef": "Full or adequate supply; enough and to spare; sufficiency; specifically, abundant productiveness of the earth; ample supply for human wants; abundance; copiousness. \"Plenty of corn...",
+          "collocations": [
+            "the plenty of sth.",
+            "major plenty"
+          ],
+          "contextSentence": "In the happy old days, there was plenty of food to eat.",
+          "isTextbook": true
+        },
+        {
+          "word": "friendly",
+          "phonetic": "/ˈfrendli/",
+          "definition": "adj. 友好的，友善的",
+          "enDef": "Having the temper and disposition of a friend; disposed to promote the good of another; kind; favorable. 2. Appropriate to, or implying, friendship; befitting friends; amicable. In...",
+          "collocations": [
+            "a very friendly person/thing",
+            "friendly condition"
+          ],
+          "contextSentence": "All the other animals were friendly.",
+          "isTextbook": true
+        },
+        {
+          "word": "peaceful",
+          "phonetic": "/ˈpiːsfəl/",
+          "definition": "adj. 和平的，非暴力的",
+          "enDef": "Possessing or enjoying peace; not disturbed by war, tumult, agitation, anxiety, or commotion; quiet; tranquil; as, a peaceful time; a peaceful country; a peaceful end. 2. Not dispo...",
+          "collocations": [
+            "a very peaceful person/thing",
+            "peaceful condition"
+          ],
+          "contextSentence": "What a peaceful and safe life!",
+          "isTextbook": true
+        },
+        {
+          "word": "arrive",
+          "phonetic": "/əˈraɪv/",
+          "definition": "v. 到达，抵达",
+          "enDef": "To come to the shore or bank. In present usage: To come in progress by water, or by traveling on land; to reach by water or by land; -- followed by at (formerly sometimes by to), a...",
+          "collocations": [
+            "the arrive of sth.",
+            "major arrive"
+          ],
+          "contextSentence": "However, in 1598, humans arrived.",
+          "isTextbook": true
+        },
+        {
+          "word": "forest",
+          "phonetic": "/ˈfɒrɪst/",
+          "definition": "n. 森林，林区",
+          "enDef": "An extensive wood; a large tract of land covered with trees; in the United States, a wood of native growth, or a tract of woodland which has never been cultivated. 2. (Eng. Law)  A...",
+          "collocations": [
+            "the forest of sth.",
+            "major forest"
+          ],
+          "contextSentence": "They cut down the trees and our lovely forest was gone.",
+          "isTextbook": true
+        },
+        {
+          "word": "hunt",
+          "phonetic": "/hʌnt/",
+          "definition": "v. 打猎；猎杀",
+          "enDef": "To search for or follow after, as game or wild animals; to chase; to pursue for the purpose of catching or killing; to follow with dogs or guns for sport or exercise; as, to hunt a...",
+          "collocations": [
+            "hunt sth.",
+            "hunt with care"
+          ],
+          "contextSentence": "They hunted us because we were slow and couldn't fly.",
+          "isTextbook": true
+        },
+        {
+          "word": "die out",
+          "phonetic": "",
+          "definition": "消失；绝迹，灭绝",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "As a result, we soon died out.",
+          "isTextbook": true
+        },
+        {
+          "word": "full",
+          "phonetic": "/fʊl/",
+          "definition": "adj. 满的；满是 …… 的",
+          "enDef": "Filled up, having within its limits all that it can contain; supplied; not empty or vacant; -- said primarily of hollow vessels, and hence of anything else; as, a cup full of water...",
+          "collocations": [
+            "a very full person/thing",
+            "full condition"
+          ],
+          "contextSentence": "The world is full of fantastic animals.",
+          "isTextbook": true
+        },
+        {
+          "word": "fantastic",
+          "phonetic": "/fænˈtæstɪk/",
+          "definition": "adj. 极好的，吸引人的，有趣的",
+          "enDef": "Existing only in imagination; fanciful; imaginary; not real; chimerical. 2. Having the nature of a phantom; unreal. Shak. 3. Indulging the vagaries of imagination; whimsical; full ...",
+          "collocations": [
+            "a very fantastic person/thing",
+            "fantastic condition"
+          ],
+          "contextSentence": "The world is full of fantastic animals.",
+          "isTextbook": true
+        },
+        {
+          "word": "as happy as a clam",
+          "phonetic": "",
+          "definition": "非常高兴的，相当满足的",
+          "enDef": "",
+          "collocations": [],
+          "contextSentence": "Make them as happy as a clam, not as dead as a dodo.",
+          "isTextbook": true
+        }
+      ]
+    }
+  ]
+}
