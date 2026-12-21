@@ -23,47 +23,19 @@
 <body class="theme-default">
 
   <!-- 顶部导航栏 -->
-  <header class="sticky top-0 z-40 bg-[var(--bg-surface)] border-b border-[var(--border-color)] px-4 py-2.5 transition-colors duration-200">
-    <div class="max-w-6xl mx-auto flex items-center justify-between">
+  <header class="sticky top-0 z-40 bg-[var(--bg-surface)] border-b border-[var(--border-color)] px-3 sm:px-4 py-2 md:py-2.5 transition-colors duration-200">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-y-2 md:flex-nowrap md:gap-4">
       <!-- 品牌 Logo 与 Slogan -->
-      <div class="flex items-center gap-3">
-        <img src="./icon/icon192.png" alt="词迹 Logo" class="w-10 h-10 rounded-xl object-cover shadow-sm border border-[var(--border-color)] bg-white" onerror="this.onerror=null; this.src='./icon/icon512.png';">
-        <div>
-          <div class="flex items-center gap-2">
-            <h1 class="font-bold text-lg tracking-tight">词迹 <span class="text-blue-500 font-medium">WordTrace</span></h1>
-          </div>
-          <p class="text-xs text-[var(--text-muted)] tracking-wider">Read it. Meet it. Remember it.</p>
+      <div class="flex items-center gap-2.5 shrink-0 order-1">
+        <img src="./icon/icon192.png" alt="词迹 Logo" class="w-8 h-8 md:w-10 md:h-10 rounded-xl object-cover shadow-sm border border-[var(--border-color)] bg-white shrink-0" onerror="this.onerror=null; this.src='./icon/icon512.png';">
+        <div class="leading-tight">
+          <h1 class="font-bold text-base md:text-lg tracking-tight whitespace-nowrap">词迹 <span class="text-blue-500 font-medium">WordTrace</span></h1>
+          <p class="hidden md:block text-xs text-[var(--text-muted)] tracking-wider whitespace-nowrap">Read it. Meet it. Remember it.</p>
         </div>
       </div>
 
-      <!-- 核心导航标签页 -->
-      <nav class="flex items-center gap-1 sm:gap-2">
-        <button id="nav-reader" onclick="app.switchTab('reader')" class="nav-btn active flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium bg-blue-500/10 text-blue-600 transition-all">
-          <i data-lucide="book-open" class="w-4 h-4"></i>
-          <span>阅读</span>
-        </button>
-        <button id="nav-review" onclick="app.switchTab('review')" class="nav-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all relative">
-          <i data-lucide="brain" class="w-4 h-4"></i>
-          <span>复习</span>
-          <span id="review-badge" class="hidden absolute -top-1 -right-1 bg-red-500 text-white text-[10px] font-bold px-1.5 py-0.2 rounded-full shadow-sm">0</span>
-        </button>
-        <button id="nav-vocab" onclick="app.switchTab('vocab')" class="nav-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all">
-          <i data-lucide="bookmark" class="w-4 h-4"></i>
-          <span>单词本</span>
-        </button>
-        <button id="nav-packs" onclick="app.switchTab('packs')" class="nav-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all">
-          <i data-lucide="graduation-cap" class="w-4 h-4"></i>
-          <span>教材库</span>
-        </button>
-        <button id="nav-share" onclick="app.switchTab('share')" class="nav-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all">
-          <i data-lucide="share-2" class="w-4 h-4"></i>
-          <span class="hidden sm:inline">备份与分享</span>
-          <span class="sm:hidden">分享</span>
-        </button>
-      </nav>
-
-      <!-- 主题切换 -->
-      <div class="flex items-center gap-1 bg-[var(--bg-muted)] p-1 rounded-lg">
+      <!-- 主题切换 (移动端在第一行右侧，桌面端在最右侧) -->
+      <div class="flex items-center gap-0.5 md:gap-1 bg-[var(--bg-muted)] p-1 rounded-lg shrink-0 order-2 md:order-3">
         <button onclick="app.setTheme('default')" title="现代雅白" class="p-1.5 rounded-md hover:bg-[var(--bg-surface)] text-xs text-[var(--text-muted)]">
           <i data-lucide="sun" class="w-4 h-4"></i>
         </button>
@@ -74,6 +46,32 @@
           <i data-lucide="moon" class="w-4 h-4"></i>
         </button>
       </div>
+
+      <!-- 核心导航标签页 (移动端第二行 5 列均分，桌面端单行居中) -->
+      <nav class="order-3 md:order-2 w-full md:w-auto grid grid-cols-5 md:flex items-center gap-1 md:gap-1.5 pt-1.5 md:pt-0 border-t border-[var(--border-color)] md:border-t-0">
+        <button id="nav-reader" onclick="app.switchTab('reader')" class="nav-btn active flex flex-col md:flex-row items-center justify-center gap-0.5 md:gap-1.5 px-1 md:px-3 py-1.5 rounded-lg text-[11px] md:text-sm font-medium whitespace-nowrap bg-blue-500/10 text-blue-600 transition-all">
+          <i data-lucide="book-open" class="w-4 h-4 shrink-0"></i>
+          <span>阅读</span>
+        </button>
+        <button id="nav-review" onclick="app.switchTab('review')" class="nav-btn flex flex-col md:flex-row items-center justify-center gap-0.5 md:gap-1.5 px-1 md:px-3 py-1.5 rounded-lg text-[11px] md:text-sm font-medium whitespace-nowrap text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all relative">
+          <i data-lucide="brain" class="w-4 h-4 shrink-0"></i>
+          <span>复习</span>
+          <span id="review-badge" class="hidden absolute top-0.5 right-1 md:-top-1 md:-right-1 bg-red-500 text-white text-[10px] font-bold px-1.5 py-0.2 rounded-full shadow-sm">0</span>
+        </button>
+        <button id="nav-vocab" onclick="app.switchTab('vocab')" class="nav-btn flex flex-col md:flex-row items-center justify-center gap-0.5 md:gap-1.5 px-1 md:px-3 py-1.5 rounded-lg text-[11px] md:text-sm font-medium whitespace-nowrap text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all">
+          <i data-lucide="bookmark" class="w-4 h-4 shrink-0"></i>
+          <span>单词本</span>
+        </button>
+        <button id="nav-packs" onclick="app.switchTab('packs')" class="nav-btn flex flex-col md:flex-row items-center justify-center gap-0.5 md:gap-1.5 px-1 md:px-3 py-1.5 rounded-lg text-[11px] md:text-sm font-medium whitespace-nowrap text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all">
+          <i data-lucide="graduation-cap" class="w-4 h-4 shrink-0"></i>
+          <span>教材库</span>
+        </button>
+        <button id="nav-share" onclick="app.switchTab('share')" class="nav-btn flex flex-col md:flex-row items-center justify-center gap-0.5 md:gap-1.5 px-1 md:px-3 py-1.5 rounded-lg text-[11px] md:text-sm font-medium whitespace-nowrap text-[var(--text-muted)] hover:bg-[var(--bg-muted)] transition-all">
+          <i data-lucide="share-2" class="w-4 h-4 shrink-0"></i>
+          <span class="hidden lg:inline">备份与分享</span>
+          <span class="lg:hidden">分享</span>
+        </button>
+      </nav>
     </div>
   </header>
 
